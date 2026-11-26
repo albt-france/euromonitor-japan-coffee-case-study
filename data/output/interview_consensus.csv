@@ -1,0 +1,6 @@
+metric,naive_mean_14_interviews,mean_13_interviews_no_isolated,consensus_by_org,p25_by_org,p75_by_org,n_orgs_used
+value_growth_pct,8.86,11.85,11.5,9.75,13.25,12
+volume_growth_pct,-4.93,-2.85,-3.13,-4.0,-2.75,12
+shelf_price_rise_pct,15.86,15.92,16.21,13.63,18.25,12
+home_retail_share_pct,34.21,34.46,34.21,33.0,35.25,12
+online_share_pct,14.36,14.69,14.54,12.0,15.38,12

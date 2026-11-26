@@ -1,0 +1,6 @@
+city,n_stores,change_before_fix,change_after_fix
+Fukuoka,15,0.22,0.22
+Kyoto,20,0.2212,0.2212
+Osaka,23,0.1273,0.2181
+Sapporo,18,0.2124,0.2124
+Tokyo,39,0.216,0.216

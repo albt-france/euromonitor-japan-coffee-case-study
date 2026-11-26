@@ -1,0 +1,65 @@
+product,country,year,kg,jpy_per_kg
+roasted,United States,2010,2783610.0,777.0
+roasted,United States,2020,2598949.0,1304.0
+roasted,United States,2024,1989682.0,1956.0
+roasted,United States,2025,2497972.0,2257.0
+roasted,Vietnam,2010,409954.0,319.0
+roasted,Vietnam,2020,409362.0,1384.0
+roasted,Vietnam,2024,1479871.0,2169.0
+roasted,Vietnam,2025,1398947.0,2376.0
+roasted,Switzerland,2010,280656.0,5742.0
+roasted,Switzerland,2020,969673.0,3998.0
+roasted,Switzerland,2024,1002466.0,4917.0
+roasted,Switzerland,2025,923386.0,5510.0
+roasted,Italy,2010,81981.0,1239.0
+roasted,Italy,2020,541782.0,1795.0
+roasted,Italy,2024,729688.0,2409.0
+roasted,Italy,2025,589582.0,2736.0
+roasted,Colombia,2010,387635.0,1150.0
+roasted,Colombia,2020,256598.0,930.0
+roasted,Colombia,2024,130656.0,1850.0
+roasted,Colombia,2025,228061.0,1924.0
+roasted,Canada,2010,5724.0,1034.0
+roasted,Canada,2020,16409.0,1543.0
+roasted,Canada,2024,70307.0,2555.0
+roasted,Canada,2025,147089.0,3114.0
+roasted,United Kingdom,2010,212220.0,1569.0
+roasted,United Kingdom,2020,713947.0,1639.0
+roasted,United Kingdom,2024,61988.0,2439.0
+roasted,United Kingdom,2025,84511.0,2825.0
+roasted,Total,2010,6311279.0,1065.0
+roasted,Total,2020,7367437.0,1686.0
+roasted,Total,2024,6011469.0,2568.0
+roasted,Total,2025,6340662.0,2855.0
+instant,Vietnam,2010,111760.0,599.0
+instant,Vietnam,2020,2869614.0,817.0
+instant,Vietnam,2024,7003286.0,1647.0
+instant,Vietnam,2025,10828486.0,2102.0
+instant,Brazil,2010,3771888.0,684.0
+instant,Brazil,2020,4468004.0,757.0
+instant,Brazil,2024,3017903.0,1526.0
+instant,Brazil,2025,2384987.0,2099.0
+instant,Indonesia,2010,856846.0,720.0
+instant,Indonesia,2020,101414.0,1018.0
+instant,Indonesia,2024,304497.0,1080.0
+instant,Indonesia,2025,838616.0,1106.0
+instant,Malaysia,2010,100780.0,2546.0
+instant,Malaysia,2020,532700.0,1084.0
+instant,Malaysia,2024,606386.0,2994.0
+instant,Malaysia,2025,493877.0,4708.0
+instant,India,2010,144464.0,724.0
+instant,India,2020,135060.0,766.0
+instant,India,2024,185816.0,1833.0
+instant,India,2025,319482.0,2325.0
+instant,Mexico,2010,254552.0,969.0
+instant,Mexico,2020,294100.0,990.0
+instant,Mexico,2024,227222.0,2689.0
+instant,Mexico,2025,259464.0,3115.0
+instant,Germany,2010,291610.0,1802.0
+instant,Germany,2020,442721.0,2410.0
+instant,Germany,2024,255557.0,4548.0
+instant,Germany,2025,253320.0,5373.0
+instant,Total,2010,7444560.0,928.0
+instant,Total,2020,10700427.0,989.0
+instant,Total,2024,12136649.0,1840.0
+instant,Total,2025,16030885.0,2284.0

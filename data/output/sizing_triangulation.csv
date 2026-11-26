@@ -1,0 +1,4 @@
+approach,value_central_bn,volume_central_kt,value_gap_vs_supply,volume_gap_vs_supply,value_gap_vs_mean
+top-down (FIES x households),387.4,117.5,-0.0512,0.1797,-0.0117
+supply (imports -> home use),408.3,99.6,0.0,0.0,0.0417
+bottom-up (audit x outlets),380.2,108.6,-0.0688,0.0904,-0.03

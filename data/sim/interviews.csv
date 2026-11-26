@@ -1,0 +1,15 @@
+interview_id,org_id,org_type,role,interview_date,mode,value_growth_pct,volume_growth_pct,shelf_price_rise_pct,home_retail_share_pct,online_share_pct,confidence,notes
+I01,ORG01,green coffee importer,trading desk manager,2026-10-19,phone (cold call),12,-3,18,34,14,high,Green prices stayed high through 2025; roasters passed costs on in steps.
+I02,ORG02,national coffee roaster,"sales manager, retail accounts",2026-10-20,video call,10,-4,20,36,15,high,Two list-price rises since 2025; some pack sizes reviewed.
+I03,ORG03,supermarket chain,"category buyer, beverages",2026-10-22,video call,9,-5,17,33,12,medium,Shoppers trade down to private label and larger ground packs.
+I04,ORG05,convenience-store chain,"category manager, drinks",2026-10-23,phone (cold call),7,-2,8,32,10,medium,Canned and PET coffee prices rose less than packaged coffee.
+I05,ORG04,beverage manufacturer (RTD and instant),sales director,2026-10-27,video call,15,1,12,38,16,medium,RTD bottles growing; instant stable.
+I06,ORG06,drugstore chain,"buyer, food and drinks",2026-10-28,video call,11,-3,16,35,13,medium,Drugstores gain coffee share with low shelf prices.
+I07,ORG07,specialty roaster,owner-manager,2026-10-30,phone (cold call),14,-6,25,30,20,low,Single-origin beans hit hardest by green prices.
+I08,ORG08,industry association,statistics officer,2026-11-02,video call,11,-3,18,35,14,high,Import volumes flat; values up sharply in 2025.
+I09,ORG04,beverage manufacturer (RTD and instant),product manager,2026-11-05,video call,17,0,13,37,17,medium,Same company as another interviewee (different department).
+I10,ORG09,cafe chain,purchasing manager,2026-11-06,phone (cold call),13,-4,19,34,12,medium,Menu prices raised twice; retail beans sold in shops.
+I11,ORG10,food distributor (wholesaler),regional sales manager,2026-11-10,video call,-30,-32,15,31,10,low,Lost a major retail contract in 2026; own volumes down sharply.
+I12,ORG11,e-commerce marketplace,"category lead, food",2026-11-11,video call,14,-1,17,36,22,medium,Online coffee subscriptions growing.
+I13,ORG12,office and vending coffee operator,operations manager,2026-11-13,phone (cold call),9,-4,14,33,11,medium,Office demand still below 2019.
+I14,ORG13,instant coffee packer,key account manager,2026-11-16,video call,12,-3,10,35,15,medium,Instant prices rose less than roast and ground.

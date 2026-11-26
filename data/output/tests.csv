@@ -1,0 +1,24 @@
+test,passed,detail
+K01 FIES long format: 53 rows (national + 52 cities) for every item and unit,true,22 item/unit pairs
+"K02 FIES national coffee = JPY 8,389 and 2,544 g (JPY 3.30/g)",true,"8389.0 JPY, 2544.0 g"
+"K03 AJCA: 2025 green total 359,382 t, equal to the top-24 file total in kg (two units)",true,359382.0 t vs 359382.0 t
+"K04 Comtrade: 11 years x 3 HS codes, one call per year",true,33 rows
+K05 AJCA and Comtrade green volumes within 5% every common year (definitions differ: decaf),true,max gap 1.4%
+"Q01 audit line ids unique, every SKU in both waves",true,7938 lines
+"Q02 price per unit plausible after cleaning (packaged 0.5-30 JPY/g, RTD 0.1-2 JPY/ml)",true,range 0.16 to 19.63
+"Q03 visits on working days only (no weekend, no Japanese public holiday)",true,240 visits
+"Q04 sample = 120 real OSM points, all in the frame",true,120 stores
+"P01 published store files carry no name, address or coordinate column",true,
+P02 no published store group under 5 stores,true,min 5 stores
+"P03 interviewees are codes with generic roles (I01..I14), no person column",true,14 interviews
+"E1 pass-through found: beans/ground about +22%, instant +9%, RTD +6% per unit (median, matched SKUs)",true,"beans 22.0%, ground 21.3%, capsule 12.9%, instant 8.8%, stick_mix 7.8%, rtd_can 5.7%, rtd_pet 5.9%"
+"E2 tax-exclusive prices found: only AU3 / Osaka / 2026-10 flagged, Osaka in line after x1.08",true,"Osaka before 12.7%, after 21.8%"
+"E3 unit errors found: RTD sizes x10 divided by 10 (6 lines), RTD g -> ml, max RTD size 600 ml",true,"6 size fixes, 390 unit fixes"
+"E4 Simpson found: Kyoto dearer than Tokyo in total, cheaper in every shared channel (beans and ground)",true,all channels: Kyoto 6.327 vs Tokyo 4.774
+"E5 shrinkflation found: only Brand C ground 200 g -> 180 g at the same price, +11% per gram",true,"61 SKUs, 11.1% per gram"
+E6 double counting found: I05 and I09 share ORG04 and count once (12 organisations used),true,naive 11.85% vs by org 11.5%
+E7 circular validation found: calibrated bottom-up matches FIES exactly and is excluded from the range,true,"gap vs FIES 0.0, vs supply -5.1%"
+"E8 isolated value found: I11 (-30%) flagged by robust z-score, explained by a lost contract",true,z = -13.83
+"F1 false signal not used: I11 absent from the consensus, which stays positive",true,consensus 11.5% vs naive mean with I11 8.86%
+X01 workbook (recalculated) reproduces the SQL sizing within 0.1%,true,13 values compared
+"X02 final range built from the three valid approaches only, low < high",true,380.0 to 410.0 JPY bn

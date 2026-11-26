@@ -1,0 +1,5 @@
+channel,n_stores,skus_per_store,avg_pack_price_jpy,avg_pack_g,basket_jpy_per_g
+coffee_specialist,20,22.0,2397.2,296.4,4.097
+convenience,37,7.0,691.0,224.6,4.097
+drugstore,24,21.0,628.7,217.8,4.097
+supermarket,39,42.0,769.7,227.3,4.097

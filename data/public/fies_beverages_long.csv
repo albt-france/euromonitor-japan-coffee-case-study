@@ -1,0 +1,1167 @@
+item_jp,item,unit,rank,city_jp,city,value
+飲料,beverages,JPY,0,全国,Japan (national),67488.0
+飲料,beverages,JPY,1,福島市,Fukushima,75689.0
+飲料,beverages,JPY,2,さいたま市,Saitama,75557.0
+飲料,beverages,JPY,3,青森市,Aomori,74638.0
+飲料,beverages,JPY,4,水戸市,Mito,74575.0
+飲料,beverages,JPY,5,宇都宮市,Utsunomiya,74029.0
+飲料,beverages,JPY,6,川崎市,Kawasaki,73851.0
+飲料,beverages,JPY,7,東京都区部,Tokyo (23 wards),73466.0
+飲料,beverages,JPY,8,富山市,Toyama,72954.0
+飲料,beverages,JPY,9,千葉市,Chiba,72507.0
+飲料,beverages,JPY,10,前橋市,Maebashi,72304.0
+飲料,beverages,JPY,11,盛岡市,Morioka,71382.0
+飲料,beverages,JPY,12,那覇市,Naha,70128.0
+飲料,beverages,JPY,13,横浜市,Yokohama,68858.0
+飲料,beverages,JPY,14,仙台市,Sendai,68451.0
+飲料,beverages,JPY,15,浜松市,Hamamatsu,68310.0
+飲料,beverages,JPY,16,高松市,Takamatsu,68282.0
+飲料,beverages,JPY,17,岡山市,Okayama,67577.0
+飲料,beverages,JPY,18,広島市,Hiroshima,66365.0
+飲料,beverages,JPY,19,大阪市,Osaka,66169.0
+飲料,beverages,JPY,20,徳島市,Tokushima,66082.0
+飲料,beverages,JPY,21,山口市,Yamaguchi,66056.0
+飲料,beverages,JPY,22,鹿児島市,Kagoshima,66008.0
+飲料,beverages,JPY,23,堺市,Sakai,65907.0
+飲料,beverages,JPY,24,宮崎市,Miyazaki,65855.0
+飲料,beverages,JPY,25,山形市,Yamagata,65819.0
+飲料,beverages,JPY,26,相模原市,Sagamihara,65244.0
+飲料,beverages,JPY,27,佐賀市,Saga,64954.0
+飲料,beverages,JPY,28,新潟市,Niigata,64925.0
+飲料,beverages,JPY,29,札幌市,Sapporo,64735.0
+飲料,beverages,JPY,30,秋田市,Akita,64373.0
+飲料,beverages,JPY,31,大津市,Otsu,64158.0
+飲料,beverages,JPY,32,静岡市,Shizuoka,64082.0
+飲料,beverages,JPY,33,岐阜市,Gifu,63750.0
+飲料,beverages,JPY,34,金沢市,Kanazawa,63648.0
+飲料,beverages,JPY,35,神戸市,Kobe,63471.0
+飲料,beverages,JPY,36,長崎市,Nagasaki,63317.0
+飲料,beverages,JPY,37,和歌山市,Wakayama,63158.0
+飲料,beverages,JPY,38,奈良市,Nara,62853.0
+飲料,beverages,JPY,39,名古屋市,Nagoya,62797.0
+飲料,beverages,JPY,40,長野市,Nagano,62575.0
+飲料,beverages,JPY,41,甲府市,Kofu,62343.0
+飲料,beverages,JPY,42,京都市,Kyoto,62053.0
+飲料,beverages,JPY,43,津市,Tsu,62041.0
+飲料,beverages,JPY,44,高知市,Kochi,61747.0
+飲料,beverages,JPY,45,鳥取市,Tottori,61615.0
+飲料,beverages,JPY,46,熊本市,Kumamoto,61053.0
+飲料,beverages,JPY,47,松江市,Matsue,61037.0
+飲料,beverages,JPY,48,福岡市,Fukuoka,60847.0
+飲料,beverages,JPY,49,北九州市,Kitakyushu,60238.0
+飲料,beverages,JPY,50,松山市,Matsuyama,59736.0
+飲料,beverages,JPY,51,福井市,Fukui,58663.0
+飲料,beverages,JPY,52,大分市,Oita,57181.0
+茶類,tea,JPY,0,全国,Japan (national),14370.0
+茶類,tea,JPY,1,川崎市,Kawasaki,17984.0
+茶類,tea,JPY,2,宇都宮市,Utsunomiya,17489.0
+茶類,tea,JPY,3,水戸市,Mito,17402.0
+茶類,tea,JPY,4,静岡市,Shizuoka,17087.0
+茶類,tea,JPY,5,浜松市,Hamamatsu,17029.0
+茶類,tea,JPY,6,千葉市,Chiba,16533.0
+茶類,tea,JPY,7,さいたま市,Saitama,16505.0
+茶類,tea,JPY,8,宮崎市,Miyazaki,16288.0
+茶類,tea,JPY,9,東京都区部,Tokyo (23 wards),16275.0
+茶類,tea,JPY,10,横浜市,Yokohama,16261.0
+茶類,tea,JPY,11,前橋市,Maebashi,15726.0
+茶類,tea,JPY,12,福島市,Fukushima,15337.0
+茶類,tea,JPY,13,富山市,Toyama,15264.0
+茶類,tea,JPY,14,仙台市,Sendai,14874.0
+茶類,tea,JPY,15,相模原市,Sagamihara,14598.0
+茶類,tea,JPY,16,長崎市,Nagasaki,14597.0
+茶類,tea,JPY,17,佐賀市,Saga,14496.0
+茶類,tea,JPY,18,甲府市,Kofu,14424.0
+茶類,tea,JPY,19,津市,Tsu,14264.0
+茶類,tea,JPY,20,名古屋市,Nagoya,14100.0
+茶類,tea,JPY,21,新潟市,Niigata,13910.0
+茶類,tea,JPY,22,盛岡市,Morioka,13760.0
+茶類,tea,JPY,23,青森市,Aomori,13550.0
+茶類,tea,JPY,24,札幌市,Sapporo,13529.0
+茶類,tea,JPY,25,岐阜市,Gifu,13505.0
+茶類,tea,JPY,26,長野市,Nagano,13418.0
+茶類,tea,JPY,27,金沢市,Kanazawa,13305.0
+茶類,tea,JPY,28,山形市,Yamagata,13135.0
+茶類,tea,JPY,29,岡山市,Okayama,12868.0
+茶類,tea,JPY,30,北九州市,Kitakyushu,12844.0
+茶類,tea,JPY,31,鹿児島市,Kagoshima,12730.0
+茶類,tea,JPY,32,福岡市,Fukuoka,12680.0
+茶類,tea,JPY,33,熊本市,Kumamoto,12577.0
+茶類,tea,JPY,34,秋田市,Akita,12569.0
+茶類,tea,JPY,35,山口市,Yamaguchi,12467.0
+茶類,tea,JPY,36,広島市,Hiroshima,12351.0
+茶類,tea,JPY,37,高松市,Takamatsu,12329.0
+茶類,tea,JPY,38,大分市,Oita,12298.0
+茶類,tea,JPY,39,堺市,Sakai,12267.0
+茶類,tea,JPY,40,福井市,Fukui,12251.0
+茶類,tea,JPY,41,神戸市,Kobe,12241.0
+茶類,tea,JPY,42,松江市,Matsue,12047.0
+茶類,tea,JPY,43,大阪市,Osaka,12013.0
+茶類,tea,JPY,44,奈良市,Nara,11959.0
+茶類,tea,JPY,45,京都市,Kyoto,11894.0
+茶類,tea,JPY,46,那覇市,Naha,11879.0
+茶類,tea,JPY,47,徳島市,Tokushima,11765.0
+茶類,tea,JPY,48,大津市,Otsu,11668.0
+茶類,tea,JPY,49,高知市,Kochi,11230.0
+茶類,tea,JPY,50,和歌山市,Wakayama,10942.0
+茶類,tea,JPY,51,松山市,Matsuyama,9909.0
+茶類,tea,JPY,52,鳥取市,Tottori,9728.0
+緑茶,green tea,JPY,0,全国,Japan (national),3187.0
+緑茶,green tea,JPY,1,静岡市,Shizuoka,7697.0
+緑茶,green tea,JPY,2,浜松市,Hamamatsu,5804.0
+緑茶,green tea,JPY,3,宮崎市,Miyazaki,5266.0
+緑茶,green tea,JPY,4,佐賀市,Saga,4648.0
+緑茶,green tea,JPY,5,長崎市,Nagasaki,4635.0
+緑茶,green tea,JPY,6,川崎市,Kawasaki,4190.0
+緑茶,green tea,JPY,7,横浜市,Yokohama,4117.0
+緑茶,green tea,JPY,8,宇都宮市,Utsunomiya,3857.0
+緑茶,green tea,JPY,9,鹿児島市,Kagoshima,3811.0
+緑茶,green tea,JPY,10,水戸市,Mito,3759.0
+緑茶,green tea,JPY,11,熊本市,Kumamoto,3741.0
+緑茶,green tea,JPY,12,千葉市,Chiba,3648.0
+緑茶,green tea,JPY,13,福岡市,Fukuoka,3616.0
+緑茶,green tea,JPY,14,相模原市,Sagamihara,3474.0
+緑茶,green tea,JPY,15,北九州市,Kitakyushu,3452.0
+緑茶,green tea,JPY,16,東京都区部,Tokyo (23 wards),3444.0
+緑茶,green tea,JPY,17,津市,Tsu,3345.0
+緑茶,green tea,JPY,18,長野市,Nagano,3264.0
+緑茶,green tea,JPY,19,仙台市,Sendai,3180.0
+緑茶,green tea,JPY,20,京都市,Kyoto,3176.0
+緑茶,green tea,JPY,21,大分市,Oita,3164.0
+緑茶,green tea,JPY,22,松江市,Matsue,3014.0
+緑茶,green tea,JPY,23,甲府市,Kofu,2966.0
+緑茶,green tea,JPY,24,さいたま市,Saitama,2942.0
+緑茶,green tea,JPY,25,奈良市,Nara,2902.0
+緑茶,green tea,JPY,26,名古屋市,Nagoya,2766.0
+緑茶,green tea,JPY,27,山形市,Yamagata,2756.0
+緑茶,green tea,JPY,28,前橋市,Maebashi,2753.0
+緑茶,green tea,JPY,29,新潟市,Niigata,2733.0
+緑茶,green tea,JPY,30,秋田市,Akita,2630.0
+緑茶,green tea,JPY,31,福島市,Fukushima,2611.0
+緑茶,green tea,JPY,32,札幌市,Sapporo,2560.0
+緑茶,green tea,JPY,33,盛岡市,Morioka,2501.0
+緑茶,green tea,JPY,34,金沢市,Kanazawa,2498.0
+緑茶,green tea,JPY,35,大津市,Otsu,2452.0
+緑茶,green tea,JPY,36,福井市,Fukui,2426.0
+緑茶,green tea,JPY,37,神戸市,Kobe,2423.0
+緑茶,green tea,JPY,38,山口市,Yamaguchi,2278.0
+緑茶,green tea,JPY,39,岐阜市,Gifu,2264.0
+緑茶,green tea,JPY,40,堺市,Sakai,2255.0
+緑茶,green tea,JPY,41,青森市,Aomori,2231.0
+緑茶,green tea,JPY,42,和歌山市,Wakayama,2179.0
+緑茶,green tea,JPY,43,高松市,Takamatsu,2159.0
+緑茶,green tea,JPY,44,富山市,Toyama,2113.0
+緑茶,green tea,JPY,45,大阪市,Osaka,2074.0
+緑茶,green tea,JPY,46,松山市,Matsuyama,2071.0
+緑茶,green tea,JPY,47,広島市,Hiroshima,1951.0
+緑茶,green tea,JPY,48,徳島市,Tokushima,1868.0
+緑茶,green tea,JPY,49,岡山市,Okayama,1833.0
+緑茶,green tea,JPY,50,鳥取市,Tottori,1604.0
+緑茶,green tea,JPY,51,高知市,Kochi,1573.0
+緑茶,green tea,JPY,52,那覇市,Naha,1246.0
+緑茶,green tea,g,0,全国,Japan (national),647.0
+緑茶,green tea,g,1,静岡市,Shizuoka,1215.0
+緑茶,green tea,g,2,浜松市,Hamamatsu,1192.0
+緑茶,green tea,g,3,京都市,Kyoto,1030.0
+緑茶,green tea,g,4,津市,Tsu,968.0
+緑茶,green tea,g,5,福岡市,Fukuoka,946.0
+緑茶,green tea,g,6,宮崎市,Miyazaki,849.0
+緑茶,green tea,g,7,奈良市,Nara,842.0
+緑茶,green tea,g,8,和歌山市,Wakayama,839.0
+緑茶,green tea,g,9,福井市,Fukui,832.0
+緑茶,green tea,g,10,佐賀市,Saga,809.0
+緑茶,green tea,g,11,長崎市,Nagasaki,801.0
+緑茶,green tea,g,12,千葉市,Chiba,777.0
+緑茶,green tea,g,13,金沢市,Kanazawa,775.0
+緑茶,green tea,g,14,大津市,Otsu,727.0
+緑茶,green tea,g,15,長野市,Nagano,717.0
+緑茶,green tea,g,16,鹿児島市,Kagoshima,701.0
+緑茶,green tea,g,17,名古屋市,Nagoya,699.0
+緑茶,green tea,g,18,北九州市,Kitakyushu,697.0
+緑茶,green tea,g,19,前橋市,Maebashi,693.0
+緑茶,green tea,g,20,熊本市,Kumamoto,682.0
+緑茶,green tea,g,21,松山市,Matsuyama,675.0
+緑茶,green tea,g,22,甲府市,Kofu,673.0
+緑茶,green tea,g,23,岐阜市,Gifu,666.0
+緑茶,green tea,g,24,富山市,Toyama,657.0
+緑茶,green tea,g,25,仙台市,Sendai,652.0
+緑茶,green tea,g,26,大分市,Oita,647.0
+緑茶,green tea,g,27,堺市,Sakai,647.0
+緑茶,green tea,g,28,水戸市,Mito,643.0
+緑茶,green tea,g,29,札幌市,Sapporo,641.0
+緑茶,green tea,g,30,横浜市,Yokohama,640.0
+緑茶,green tea,g,31,秋田市,Akita,638.0
+緑茶,green tea,g,32,宇都宮市,Utsunomiya,637.0
+緑茶,green tea,g,33,川崎市,Kawasaki,637.0
+緑茶,green tea,g,34,松江市,Matsue,635.0
+緑茶,green tea,g,35,広島市,Hiroshima,625.0
+緑茶,green tea,g,36,高松市,Takamatsu,609.0
+緑茶,green tea,g,37,岡山市,Okayama,603.0
+緑茶,green tea,g,38,相模原市,Sagamihara,597.0
+緑茶,green tea,g,39,山口市,Yamaguchi,581.0
+緑茶,green tea,g,40,東京都区部,Tokyo (23 wards),571.0
+緑茶,green tea,g,41,福島市,Fukushima,566.0
+緑茶,green tea,g,42,さいたま市,Saitama,565.0
+緑茶,green tea,g,43,新潟市,Niigata,561.0
+緑茶,green tea,g,44,大阪市,Osaka,554.0
+緑茶,green tea,g,45,山形市,Yamagata,540.0
+緑茶,green tea,g,46,青森市,Aomori,536.0
+緑茶,green tea,g,47,神戸市,Kobe,529.0
+緑茶,green tea,g,48,高知市,Kochi,499.0
+緑茶,green tea,g,49,盛岡市,Morioka,491.0
+緑茶,green tea,g,50,鳥取市,Tottori,430.0
+緑茶,green tea,g,51,徳島市,Tokushima,416.0
+緑茶,green tea,g,52,那覇市,Naha,331.0
+紅茶,black tea,JPY,0,全国,Japan (national),878.0
+紅茶,black tea,JPY,1,東京都区部,Tokyo (23 wards),1618.0
+紅茶,black tea,JPY,2,横浜市,Yokohama,1563.0
+紅茶,black tea,JPY,3,神戸市,Kobe,1531.0
+紅茶,black tea,JPY,4,川崎市,Kawasaki,1339.0
+紅茶,black tea,JPY,5,さいたま市,Saitama,1283.0
+紅茶,black tea,JPY,6,奈良市,Nara,1192.0
+紅茶,black tea,JPY,7,水戸市,Mito,1146.0
+紅茶,black tea,JPY,8,岡山市,Okayama,1135.0
+紅茶,black tea,JPY,9,京都市,Kyoto,1123.0
+紅茶,black tea,JPY,10,仙台市,Sendai,1120.0
+紅茶,black tea,JPY,11,相模原市,Sagamihara,1110.0
+紅茶,black tea,JPY,12,千葉市,Chiba,1097.0
+紅茶,black tea,JPY,13,名古屋市,Nagoya,1089.0
+紅茶,black tea,JPY,14,広島市,Hiroshima,998.0
+紅茶,black tea,JPY,15,堺市,Sakai,944.0
+紅茶,black tea,JPY,16,大津市,Otsu,919.0
+紅茶,black tea,JPY,17,浜松市,Hamamatsu,919.0
+紅茶,black tea,JPY,18,高松市,Takamatsu,858.0
+紅茶,black tea,JPY,19,宇都宮市,Utsunomiya,848.0
+紅茶,black tea,JPY,20,大阪市,Osaka,840.0
+紅茶,black tea,JPY,21,札幌市,Sapporo,831.0
+紅茶,black tea,JPY,22,福岡市,Fukuoka,826.0
+紅茶,black tea,JPY,23,和歌山市,Wakayama,825.0
+紅茶,black tea,JPY,24,鹿児島市,Kagoshima,812.0
+紅茶,black tea,JPY,25,秋田市,Akita,807.0
+紅茶,black tea,JPY,26,長崎市,Nagasaki,791.0
+紅茶,black tea,JPY,27,山形市,Yamagata,762.0
+紅茶,black tea,JPY,28,甲府市,Kofu,749.0
+紅茶,black tea,JPY,29,熊本市,Kumamoto,749.0
+紅茶,black tea,JPY,30,金沢市,Kanazawa,738.0
+紅茶,black tea,JPY,31,那覇市,Naha,738.0
+紅茶,black tea,JPY,32,富山市,Toyama,732.0
+紅茶,black tea,JPY,33,山口市,Yamaguchi,732.0
+紅茶,black tea,JPY,34,静岡市,Shizuoka,722.0
+紅茶,black tea,JPY,35,福島市,Fukushima,709.0
+紅茶,black tea,JPY,36,新潟市,Niigata,697.0
+紅茶,black tea,JPY,37,岐阜市,Gifu,696.0
+紅茶,black tea,JPY,38,盛岡市,Morioka,679.0
+紅茶,black tea,JPY,39,大分市,Oita,670.0
+紅茶,black tea,JPY,40,津市,Tsu,659.0
+紅茶,black tea,JPY,41,徳島市,Tokushima,652.0
+紅茶,black tea,JPY,42,長野市,Nagano,644.0
+紅茶,black tea,JPY,43,前橋市,Maebashi,604.0
+紅茶,black tea,JPY,44,北九州市,Kitakyushu,601.0
+紅茶,black tea,JPY,45,松江市,Matsue,599.0
+紅茶,black tea,JPY,46,松山市,Matsuyama,539.0
+紅茶,black tea,JPY,47,高知市,Kochi,534.0
+紅茶,black tea,JPY,48,宮崎市,Miyazaki,509.0
+紅茶,black tea,JPY,49,福井市,Fukui,495.0
+紅茶,black tea,JPY,50,青森市,Aomori,493.0
+紅茶,black tea,JPY,51,鳥取市,Tottori,492.0
+紅茶,black tea,JPY,52,佐賀市,Saga,447.0
+紅茶,black tea,g,0,全国,Japan (national),192.0
+紅茶,black tea,g,1,神戸市,Kobe,370.0
+紅茶,black tea,g,2,東京都区部,Tokyo (23 wards),339.0
+紅茶,black tea,g,3,横浜市,Yokohama,335.0
+紅茶,black tea,g,4,仙台市,Sendai,322.0
+紅茶,black tea,g,5,さいたま市,Saitama,316.0
+紅茶,black tea,g,6,相模原市,Sagamihara,303.0
+紅茶,black tea,g,7,奈良市,Nara,298.0
+紅茶,black tea,g,8,堺市,Sakai,296.0
+紅茶,black tea,g,9,川崎市,Kawasaki,291.0
+紅茶,black tea,g,10,京都市,Kyoto,285.0
+紅茶,black tea,g,11,名古屋市,Nagoya,250.0
+紅茶,black tea,g,12,浜松市,Hamamatsu,248.0
+紅茶,black tea,g,13,那覇市,Naha,238.0
+紅茶,black tea,g,14,長崎市,Nagasaki,233.0
+紅茶,black tea,g,15,千葉市,Chiba,229.0
+紅茶,black tea,g,16,大津市,Otsu,227.0
+紅茶,black tea,g,17,静岡市,Shizuoka,222.0
+紅茶,black tea,g,18,札幌市,Sapporo,216.0
+紅茶,black tea,g,19,福岡市,Fukuoka,213.0
+紅茶,black tea,g,20,秋田市,Akita,209.0
+紅茶,black tea,g,21,和歌山市,Wakayama,200.0
+紅茶,black tea,g,22,山口市,Yamaguchi,197.0
+紅茶,black tea,g,23,大阪市,Osaka,190.0
+紅茶,black tea,g,24,宇都宮市,Utsunomiya,184.0
+紅茶,black tea,g,25,岡山市,Okayama,179.0
+紅茶,black tea,g,26,水戸市,Mito,178.0
+紅茶,black tea,g,27,大分市,Oita,164.0
+紅茶,black tea,g,28,甲府市,Kofu,163.0
+紅茶,black tea,g,29,高松市,Takamatsu,158.0
+紅茶,black tea,g,30,長野市,Nagano,154.0
+紅茶,black tea,g,31,山形市,Yamagata,152.0
+紅茶,black tea,g,32,富山市,Toyama,152.0
+紅茶,black tea,g,33,熊本市,Kumamoto,152.0
+紅茶,black tea,g,34,鹿児島市,Kagoshima,151.0
+紅茶,black tea,g,35,北九州市,Kitakyushu,146.0
+紅茶,black tea,g,36,福島市,Fukushima,146.0
+紅茶,black tea,g,37,岐阜市,Gifu,143.0
+紅茶,black tea,g,38,津市,Tsu,141.0
+紅茶,black tea,g,39,金沢市,Kanazawa,140.0
+紅茶,black tea,g,40,広島市,Hiroshima,138.0
+紅茶,black tea,g,41,徳島市,Tokushima,136.0
+紅茶,black tea,g,42,盛岡市,Morioka,127.0
+紅茶,black tea,g,43,新潟市,Niigata,126.0
+紅茶,black tea,g,44,松山市,Matsuyama,115.0
+紅茶,black tea,g,45,松江市,Matsue,115.0
+紅茶,black tea,g,46,宮崎市,Miyazaki,115.0
+紅茶,black tea,g,47,鳥取市,Tottori,111.0
+紅茶,black tea,g,48,福井市,Fukui,108.0
+紅茶,black tea,g,49,青森市,Aomori,98.0
+紅茶,black tea,g,50,前橋市,Maebashi,97.0
+紅茶,black tea,g,51,高知市,Kochi,86.0
+紅茶,black tea,g,52,佐賀市,Saga,83.0
+他の茶葉,other tea leaves,JPY,0,全国,Japan (national),1672.0
+他の茶葉,other tea leaves,JPY,1,北九州市,Kitakyushu,2191.0
+他の茶葉,other tea leaves,JPY,2,名古屋市,Nagoya,2064.0
+他の茶葉,other tea leaves,JPY,3,奈良市,Nara,2029.0
+他の茶葉,other tea leaves,JPY,4,広島市,Hiroshima,1985.0
+他の茶葉,other tea leaves,JPY,5,松江市,Matsue,1976.0
+他の茶葉,other tea leaves,JPY,6,さいたま市,Saitama,1963.0
+他の茶葉,other tea leaves,JPY,7,京都市,Kyoto,1962.0
+他の茶葉,other tea leaves,JPY,8,福島市,Fukushima,1942.0
+他の茶葉,other tea leaves,JPY,9,川崎市,Kawasaki,1927.0
+他の茶葉,other tea leaves,JPY,10,山口市,Yamaguchi,1926.0
+他の茶葉,other tea leaves,JPY,11,横浜市,Yokohama,1915.0
+他の茶葉,other tea leaves,JPY,12,東京都区部,Tokyo (23 wards),1893.0
+他の茶葉,other tea leaves,JPY,13,宮崎市,Miyazaki,1872.0
+他の茶葉,other tea leaves,JPY,14,岡山市,Okayama,1835.0
+他の茶葉,other tea leaves,JPY,15,神戸市,Kobe,1829.0
+他の茶葉,other tea leaves,JPY,16,堺市,Sakai,1815.0
+他の茶葉,other tea leaves,JPY,17,富山市,Toyama,1802.0
+他の茶葉,other tea leaves,JPY,18,秋田市,Akita,1774.0
+他の茶葉,other tea leaves,JPY,19,佐賀市,Saga,1699.0
+他の茶葉,other tea leaves,JPY,20,津市,Tsu,1690.0
+他の茶葉,other tea leaves,JPY,21,高松市,Takamatsu,1670.0
+他の茶葉,other tea leaves,JPY,22,岐阜市,Gifu,1669.0
+他の茶葉,other tea leaves,JPY,23,相模原市,Sagamihara,1667.0
+他の茶葉,other tea leaves,JPY,24,大津市,Otsu,1654.0
+他の茶葉,other tea leaves,JPY,25,宇都宮市,Utsunomiya,1654.0
+他の茶葉,other tea leaves,JPY,26,浜松市,Hamamatsu,1649.0
+他の茶葉,other tea leaves,JPY,27,大阪市,Osaka,1618.0
+他の茶葉,other tea leaves,JPY,28,鳥取市,Tottori,1603.0
+他の茶葉,other tea leaves,JPY,29,千葉市,Chiba,1602.0
+他の茶葉,other tea leaves,JPY,30,金沢市,Kanazawa,1594.0
+他の茶葉,other tea leaves,JPY,31,甲府市,Kofu,1588.0
+他の茶葉,other tea leaves,JPY,32,長崎市,Nagasaki,1585.0
+他の茶葉,other tea leaves,JPY,33,前橋市,Maebashi,1577.0
+他の茶葉,other tea leaves,JPY,34,盛岡市,Morioka,1571.0
+他の茶葉,other tea leaves,JPY,35,和歌山市,Wakayama,1565.0
+他の茶葉,other tea leaves,JPY,36,福岡市,Fukuoka,1559.0
+他の茶葉,other tea leaves,JPY,37,松山市,Matsuyama,1546.0
+他の茶葉,other tea leaves,JPY,38,熊本市,Kumamoto,1545.0
+他の茶葉,other tea leaves,JPY,39,大分市,Oita,1543.0
+他の茶葉,other tea leaves,JPY,40,仙台市,Sendai,1540.0
+他の茶葉,other tea leaves,JPY,41,徳島市,Tokushima,1499.0
+他の茶葉,other tea leaves,JPY,42,水戸市,Mito,1490.0
+他の茶葉,other tea leaves,JPY,43,高知市,Kochi,1472.0
+他の茶葉,other tea leaves,JPY,44,新潟市,Niigata,1469.0
+他の茶葉,other tea leaves,JPY,45,鹿児島市,Kagoshima,1452.0
+他の茶葉,other tea leaves,JPY,46,福井市,Fukui,1403.0
+他の茶葉,other tea leaves,JPY,47,札幌市,Sapporo,1395.0
+他の茶葉,other tea leaves,JPY,48,長野市,Nagano,1393.0
+他の茶葉,other tea leaves,JPY,49,山形市,Yamagata,1363.0
+他の茶葉,other tea leaves,JPY,50,青森市,Aomori,1336.0
+他の茶葉,other tea leaves,JPY,51,那覇市,Naha,1295.0
+他の茶葉,other tea leaves,JPY,52,静岡市,Shizuoka,1275.0
+他の茶葉,other tea leaves,g,0,全国,Japan (national),1161.0
+他の茶葉,other tea leaves,g,1,堺市,Sakai,2225.0
+他の茶葉,other tea leaves,g,2,京都市,Kyoto,1970.0
+他の茶葉,other tea leaves,g,3,松山市,Matsuyama,1591.0
+他の茶葉,other tea leaves,g,4,大阪市,Osaka,1577.0
+他の茶葉,other tea leaves,g,5,大津市,Otsu,1461.0
+他の茶葉,other tea leaves,g,6,岡山市,Okayama,1434.0
+他の茶葉,other tea leaves,g,7,津市,Tsu,1397.0
+他の茶葉,other tea leaves,g,8,徳島市,Tokushima,1385.0
+他の茶葉,other tea leaves,g,9,名古屋市,Nagoya,1384.0
+他の茶葉,other tea leaves,g,10,川崎市,Kawasaki,1357.0
+他の茶葉,other tea leaves,g,11,岐阜市,Gifu,1352.0
+他の茶葉,other tea leaves,g,12,北九州市,Kitakyushu,1343.0
+他の茶葉,other tea leaves,g,13,千葉市,Chiba,1323.0
+他の茶葉,other tea leaves,g,14,富山市,Toyama,1308.0
+他の茶葉,other tea leaves,g,15,奈良市,Nara,1294.0
+他の茶葉,other tea leaves,g,16,佐賀市,Saga,1281.0
+他の茶葉,other tea leaves,g,17,宮崎市,Miyazaki,1279.0
+他の茶葉,other tea leaves,g,18,大分市,Oita,1252.0
+他の茶葉,other tea leaves,g,19,甲府市,Kofu,1234.0
+他の茶葉,other tea leaves,g,20,高松市,Takamatsu,1222.0
+他の茶葉,other tea leaves,g,21,横浜市,Yokohama,1197.0
+他の茶葉,other tea leaves,g,22,静岡市,Shizuoka,1167.0
+他の茶葉,other tea leaves,g,23,山口市,Yamaguchi,1155.0
+他の茶葉,other tea leaves,g,24,浜松市,Hamamatsu,1151.0
+他の茶葉,other tea leaves,g,25,福岡市,Fukuoka,1150.0
+他の茶葉,other tea leaves,g,26,東京都区部,Tokyo (23 wards),1148.0
+他の茶葉,other tea leaves,g,27,さいたま市,Saitama,1147.0
+他の茶葉,other tea leaves,g,28,熊本市,Kumamoto,1145.0
+他の茶葉,other tea leaves,g,29,福島市,Fukushima,1145.0
+他の茶葉,other tea leaves,g,30,長崎市,Nagasaki,1098.0
+他の茶葉,other tea leaves,g,31,高知市,Kochi,1096.0
+他の茶葉,other tea leaves,g,32,神戸市,Kobe,1081.0
+他の茶葉,other tea leaves,g,33,相模原市,Sagamihara,1073.0
+他の茶葉,other tea leaves,g,34,金沢市,Kanazawa,1066.0
+他の茶葉,other tea leaves,g,35,仙台市,Sendai,1062.0
+他の茶葉,other tea leaves,g,36,松江市,Matsue,1049.0
+他の茶葉,other tea leaves,g,37,広島市,Hiroshima,1047.0
+他の茶葉,other tea leaves,g,38,前橋市,Maebashi,1025.0
+他の茶葉,other tea leaves,g,39,新潟市,Niigata,1015.0
+他の茶葉,other tea leaves,g,40,鳥取市,Tottori,1006.0
+他の茶葉,other tea leaves,g,41,秋田市,Akita,987.0
+他の茶葉,other tea leaves,g,42,水戸市,Mito,981.0
+他の茶葉,other tea leaves,g,43,山形市,Yamagata,971.0
+他の茶葉,other tea leaves,g,44,和歌山市,Wakayama,966.0
+他の茶葉,other tea leaves,g,45,鹿児島市,Kagoshima,944.0
+他の茶葉,other tea leaves,g,46,長野市,Nagano,931.0
+他の茶葉,other tea leaves,g,47,札幌市,Sapporo,893.0
+他の茶葉,other tea leaves,g,48,盛岡市,Morioka,797.0
+他の茶葉,other tea leaves,g,49,福井市,Fukui,770.0
+他の茶葉,other tea leaves,g,50,宇都宮市,Utsunomiya,754.0
+他の茶葉,other tea leaves,g,51,那覇市,Naha,696.0
+他の茶葉,other tea leaves,g,52,青森市,Aomori,687.0
+茶飲料,tea beverages,JPY,0,全国,Japan (national),8633.0
+茶飲料,tea beverages,JPY,1,宇都宮市,Utsunomiya,11130.0
+茶飲料,tea beverages,JPY,2,水戸市,Mito,11007.0
+茶飲料,tea beverages,JPY,3,前橋市,Maebashi,10792.0
+茶飲料,tea beverages,JPY,4,富山市,Toyama,10617.0
+茶飲料,tea beverages,JPY,5,川崎市,Kawasaki,10529.0
+茶飲料,tea beverages,JPY,6,さいたま市,Saitama,10316.0
+茶飲料,tea beverages,JPY,7,千葉市,Chiba,10186.0
+茶飲料,tea beverages,JPY,8,福島市,Fukushima,10075.0
+茶飲料,tea beverages,JPY,9,青森市,Aomori,9490.0
+茶飲料,tea beverages,JPY,10,東京都区部,Tokyo (23 wards),9319.0
+茶飲料,tea beverages,JPY,11,甲府市,Kofu,9121.0
+茶飲料,tea beverages,JPY,12,仙台市,Sendai,9033.0
+茶飲料,tea beverages,JPY,13,新潟市,Niigata,9010.0
+茶飲料,tea beverages,JPY,14,盛岡市,Morioka,9010.0
+茶飲料,tea beverages,JPY,15,岐阜市,Gifu,8876.0
+茶飲料,tea beverages,JPY,16,札幌市,Sapporo,8743.0
+茶飲料,tea beverages,JPY,17,横浜市,Yokohama,8666.0
+茶飲料,tea beverages,JPY,18,浜松市,Hamamatsu,8657.0
+茶飲料,tea beverages,JPY,19,宮崎市,Miyazaki,8641.0
+茶飲料,tea beverages,JPY,20,那覇市,Naha,8600.0
+茶飲料,tea beverages,JPY,21,津市,Tsu,8570.0
+茶飲料,tea beverages,JPY,22,金沢市,Kanazawa,8474.0
+茶飲料,tea beverages,JPY,23,相模原市,Sagamihara,8347.0
+茶飲料,tea beverages,JPY,24,山形市,Yamagata,8254.0
+茶飲料,tea beverages,JPY,25,名古屋市,Nagoya,8181.0
+茶飲料,tea beverages,JPY,26,長野市,Nagano,8117.0
+茶飲料,tea beverages,JPY,27,岡山市,Okayama,8065.0
+茶飲料,tea beverages,JPY,28,福井市,Fukui,7926.0
+茶飲料,tea beverages,JPY,29,徳島市,Tokushima,7745.0
+茶飲料,tea beverages,JPY,30,佐賀市,Saga,7702.0
+茶飲料,tea beverages,JPY,31,高知市,Kochi,7651.0
+茶飲料,tea beverages,JPY,32,高松市,Takamatsu,7642.0
+茶飲料,tea beverages,JPY,33,長崎市,Nagasaki,7586.0
+茶飲料,tea beverages,JPY,34,山口市,Yamaguchi,7530.0
+茶飲料,tea beverages,JPY,35,大阪市,Osaka,7481.0
+茶飲料,tea beverages,JPY,36,広島市,Hiroshima,7417.0
+茶飲料,tea beverages,JPY,37,静岡市,Shizuoka,7393.0
+茶飲料,tea beverages,JPY,38,秋田市,Akita,7358.0
+茶飲料,tea beverages,JPY,39,堺市,Sakai,7253.0
+茶飲料,tea beverages,JPY,40,大分市,Oita,6921.0
+茶飲料,tea beverages,JPY,41,福岡市,Fukuoka,6679.0
+茶飲料,tea beverages,JPY,42,鹿児島市,Kagoshima,6656.0
+茶飲料,tea beverages,JPY,43,大津市,Otsu,6643.0
+茶飲料,tea beverages,JPY,44,北九州市,Kitakyushu,6600.0
+茶飲料,tea beverages,JPY,45,熊本市,Kumamoto,6542.0
+茶飲料,tea beverages,JPY,46,松江市,Matsue,6459.0
+茶飲料,tea beverages,JPY,47,神戸市,Kobe,6457.0
+茶飲料,tea beverages,JPY,48,和歌山市,Wakayama,6375.0
+茶飲料,tea beverages,JPY,49,鳥取市,Tottori,6029.0
+茶飲料,tea beverages,JPY,50,奈良市,Nara,5835.0
+茶飲料,tea beverages,JPY,51,松山市,Matsuyama,5753.0
+茶飲料,tea beverages,JPY,52,京都市,Kyoto,5633.0
+コーヒー・ココア,coffee and cocoa,JPY,0,全国,Japan (national),14513.0
+コーヒー・ココア,coffee and cocoa,JPY,1,大津市,Otsu,16805.0
+コーヒー・ココア,coffee and cocoa,JPY,2,富山市,Toyama,16317.0
+コーヒー・ココア,coffee and cocoa,JPY,3,青森市,Aomori,16186.0
+コーヒー・ココア,coffee and cocoa,JPY,4,さいたま市,Saitama,16102.0
+コーヒー・ココア,coffee and cocoa,JPY,5,鳥取市,Tottori,15984.0
+コーヒー・ココア,coffee and cocoa,JPY,6,東京都区部,Tokyo (23 wards),15945.0
+コーヒー・ココア,coffee and cocoa,JPY,7,京都市,Kyoto,15926.0
+コーヒー・ココア,coffee and cocoa,JPY,8,水戸市,Mito,15805.0
+コーヒー・ココア,coffee and cocoa,JPY,9,盛岡市,Morioka,15761.0
+コーヒー・ココア,coffee and cocoa,JPY,10,広島市,Hiroshima,15654.0
+コーヒー・ココア,coffee and cocoa,JPY,11,山口市,Yamaguchi,15410.0
+コーヒー・ココア,coffee and cocoa,JPY,12,札幌市,Sapporo,15325.0
+コーヒー・ココア,coffee and cocoa,JPY,13,高松市,Takamatsu,15239.0
+コーヒー・ココア,coffee and cocoa,JPY,14,福島市,Fukushima,15152.0
+コーヒー・ココア,coffee and cocoa,JPY,15,那覇市,Naha,15120.0
+コーヒー・ココア,coffee and cocoa,JPY,16,長野市,Nagano,15067.0
+コーヒー・ココア,coffee and cocoa,JPY,17,岡山市,Okayama,14974.0
+コーヒー・ココア,coffee and cocoa,JPY,18,千葉市,Chiba,14880.0
+コーヒー・ココア,coffee and cocoa,JPY,19,松江市,Matsue,14857.0
+コーヒー・ココア,coffee and cocoa,JPY,20,川崎市,Kawasaki,14795.0
+コーヒー・ココア,coffee and cocoa,JPY,21,堺市,Sakai,14740.0
+コーヒー・ココア,coffee and cocoa,JPY,22,岐阜市,Gifu,14657.0
+コーヒー・ココア,coffee and cocoa,JPY,23,山形市,Yamagata,14625.0
+コーヒー・ココア,coffee and cocoa,JPY,24,秋田市,Akita,14567.0
+コーヒー・ココア,coffee and cocoa,JPY,25,和歌山市,Wakayama,14543.0
+コーヒー・ココア,coffee and cocoa,JPY,26,仙台市,Sendai,14533.0
+コーヒー・ココア,coffee and cocoa,JPY,27,金沢市,Kanazawa,14498.0
+コーヒー・ココア,coffee and cocoa,JPY,28,新潟市,Niigata,14450.0
+コーヒー・ココア,coffee and cocoa,JPY,29,相模原市,Sagamihara,14444.0
+コーヒー・ココア,coffee and cocoa,JPY,30,奈良市,Nara,14439.0
+コーヒー・ココア,coffee and cocoa,JPY,31,徳島市,Tokushima,14370.0
+コーヒー・ココア,coffee and cocoa,JPY,32,神戸市,Kobe,14344.0
+コーヒー・ココア,coffee and cocoa,JPY,33,福井市,Fukui,14286.0
+コーヒー・ココア,coffee and cocoa,JPY,34,大阪市,Osaka,14265.0
+コーヒー・ココア,coffee and cocoa,JPY,35,名古屋市,Nagoya,14254.0
+コーヒー・ココア,coffee and cocoa,JPY,36,前橋市,Maebashi,14139.0
+コーヒー・ココア,coffee and cocoa,JPY,37,津市,Tsu,14114.0
+コーヒー・ココア,coffee and cocoa,JPY,38,横浜市,Yokohama,14009.0
+コーヒー・ココア,coffee and cocoa,JPY,39,宇都宮市,Utsunomiya,13744.0
+コーヒー・ココア,coffee and cocoa,JPY,40,福岡市,Fukuoka,13522.0
+コーヒー・ココア,coffee and cocoa,JPY,41,高知市,Kochi,13473.0
+コーヒー・ココア,coffee and cocoa,JPY,42,松山市,Matsuyama,13162.0
+コーヒー・ココア,coffee and cocoa,JPY,43,長崎市,Nagasaki,13039.0
+コーヒー・ココア,coffee and cocoa,JPY,44,北九州市,Kitakyushu,12853.0
+コーヒー・ココア,coffee and cocoa,JPY,45,大分市,Oita,12730.0
+コーヒー・ココア,coffee and cocoa,JPY,46,佐賀市,Saga,12683.0
+コーヒー・ココア,coffee and cocoa,JPY,47,甲府市,Kofu,12511.0
+コーヒー・ココア,coffee and cocoa,JPY,48,熊本市,Kumamoto,12122.0
+コーヒー・ココア,coffee and cocoa,JPY,49,浜松市,Hamamatsu,12100.0
+コーヒー・ココア,coffee and cocoa,JPY,50,鹿児島市,Kagoshima,11921.0
+コーヒー・ココア,coffee and cocoa,JPY,51,宮崎市,Miyazaki,11434.0
+コーヒー・ココア,coffee and cocoa,JPY,52,静岡市,Shizuoka,11333.0
+コーヒー,coffee,JPY,0,全国,Japan (national),8389.0
+コーヒー,coffee,JPY,1,大津市,Otsu,10396.0
+コーヒー,coffee,JPY,2,京都市,Kyoto,10149.0
+コーヒー,coffee,JPY,3,水戸市,Mito,9749.0
+コーヒー,coffee,JPY,4,東京都区部,Tokyo (23 wards),9679.0
+コーヒー,coffee,JPY,5,神戸市,Kobe,9641.0
+コーヒー,coffee,JPY,6,広島市,Hiroshima,9549.0
+コーヒー,coffee,JPY,7,盛岡市,Morioka,9460.0
+コーヒー,coffee,JPY,8,松江市,Matsue,9294.0
+コーヒー,coffee,JPY,9,長野市,Nagano,9232.0
+コーヒー,coffee,JPY,10,札幌市,Sapporo,9227.0
+コーヒー,coffee,JPY,11,秋田市,Akita,9215.0
+コーヒー,coffee,JPY,12,さいたま市,Saitama,9147.0
+コーヒー,coffee,JPY,13,横浜市,Yokohama,9110.0
+コーヒー,coffee,JPY,14,金沢市,Kanazawa,9096.0
+コーヒー,coffee,JPY,15,奈良市,Nara,9044.0
+コーヒー,coffee,JPY,16,千葉市,Chiba,8916.0
+コーヒー,coffee,JPY,17,山形市,Yamagata,8820.0
+コーヒー,coffee,JPY,18,鳥取市,Tottori,8773.0
+コーヒー,coffee,JPY,19,岡山市,Okayama,8735.0
+コーヒー,coffee,JPY,20,徳島市,Tokushima,8711.0
+コーヒー,coffee,JPY,21,仙台市,Sendai,8591.0
+コーヒー,coffee,JPY,22,富山市,Toyama,8589.0
+コーヒー,coffee,JPY,23,福島市,Fukushima,8585.0
+コーヒー,coffee,JPY,24,山口市,Yamaguchi,8468.0
+コーヒー,coffee,JPY,25,宇都宮市,Utsunomiya,8466.0
+コーヒー,coffee,JPY,26,名古屋市,Nagoya,8462.0
+コーヒー,coffee,JPY,27,川崎市,Kawasaki,8372.0
+コーヒー,coffee,JPY,28,津市,Tsu,8350.0
+コーヒー,coffee,JPY,29,相模原市,Sagamihara,8330.0
+コーヒー,coffee,JPY,30,堺市,Sakai,8314.0
+コーヒー,coffee,JPY,31,青森市,Aomori,8297.0
+コーヒー,coffee,JPY,32,長崎市,Nagasaki,8256.0
+コーヒー,coffee,JPY,33,和歌山市,Wakayama,8214.0
+コーヒー,coffee,JPY,34,福岡市,Fukuoka,8167.0
+コーヒー,coffee,JPY,35,前橋市,Maebashi,8137.0
+コーヒー,coffee,JPY,36,高松市,Takamatsu,8081.0
+コーヒー,coffee,JPY,37,北九州市,Kitakyushu,8038.0
+コーヒー,coffee,JPY,38,新潟市,Niigata,8006.0
+コーヒー,coffee,JPY,39,岐阜市,Gifu,7954.0
+コーヒー,coffee,JPY,40,大阪市,Osaka,7869.0
+コーヒー,coffee,JPY,41,那覇市,Naha,7365.0
+コーヒー,coffee,JPY,42,福井市,Fukui,7285.0
+コーヒー,coffee,JPY,43,松山市,Matsuyama,7273.0
+コーヒー,coffee,JPY,44,熊本市,Kumamoto,7203.0
+コーヒー,coffee,JPY,45,佐賀市,Saga,7192.0
+コーヒー,coffee,JPY,46,大分市,Oita,7125.0
+コーヒー,coffee,JPY,47,甲府市,Kofu,7040.0
+コーヒー,coffee,JPY,48,高知市,Kochi,6808.0
+コーヒー,coffee,JPY,49,鹿児島市,Kagoshima,6752.0
+コーヒー,coffee,JPY,50,浜松市,Hamamatsu,6623.0
+コーヒー,coffee,JPY,51,宮崎市,Miyazaki,6595.0
+コーヒー,coffee,JPY,52,静岡市,Shizuoka,6414.0
+コーヒー,coffee,g,0,全国,Japan (national),2544.0
+コーヒー,coffee,g,1,京都市,Kyoto,3265.0
+コーヒー,coffee,g,2,金沢市,Kanazawa,3259.0
+コーヒー,coffee,g,3,大津市,Otsu,3130.0
+コーヒー,coffee,g,4,広島市,Hiroshima,3126.0
+コーヒー,coffee,g,5,神戸市,Kobe,2989.0
+コーヒー,coffee,g,6,福岡市,Fukuoka,2977.0
+コーヒー,coffee,g,7,岡山市,Okayama,2903.0
+コーヒー,coffee,g,8,松江市,Matsue,2841.0
+コーヒー,coffee,g,9,山口市,Yamaguchi,2830.0
+コーヒー,coffee,g,10,鳥取市,Tottori,2813.0
+コーヒー,coffee,g,11,盛岡市,Morioka,2809.0
+コーヒー,coffee,g,12,横浜市,Yokohama,2755.0
+コーヒー,coffee,g,13,札幌市,Sapporo,2751.0
+コーヒー,coffee,g,14,堺市,Sakai,2683.0
+コーヒー,coffee,g,15,さいたま市,Saitama,2654.0
+コーヒー,coffee,g,16,名古屋市,Nagoya,2644.0
+コーヒー,coffee,g,17,水戸市,Mito,2638.0
+コーヒー,coffee,g,18,山形市,Yamagata,2616.0
+コーヒー,coffee,g,19,千葉市,Chiba,2602.0
+コーヒー,coffee,g,20,長野市,Nagano,2600.0
+コーヒー,coffee,g,21,徳島市,Tokushima,2600.0
+コーヒー,coffee,g,22,津市,Tsu,2598.0
+コーヒー,coffee,g,23,奈良市,Nara,2587.0
+コーヒー,coffee,g,24,青森市,Aomori,2574.0
+コーヒー,coffee,g,25,相模原市,Sagamihara,2555.0
+コーヒー,coffee,g,26,東京都区部,Tokyo (23 wards),2543.0
+コーヒー,coffee,g,27,秋田市,Akita,2542.0
+コーヒー,coffee,g,28,宇都宮市,Utsunomiya,2522.0
+コーヒー,coffee,g,29,仙台市,Sendai,2521.0
+コーヒー,coffee,g,30,前橋市,Maebashi,2486.0
+コーヒー,coffee,g,31,大阪市,Osaka,2465.0
+コーヒー,coffee,g,32,川崎市,Kawasaki,2447.0
+コーヒー,coffee,g,33,長崎市,Nagasaki,2421.0
+コーヒー,coffee,g,34,新潟市,Niigata,2401.0
+コーヒー,coffee,g,35,福島市,Fukushima,2367.0
+コーヒー,coffee,g,36,北九州市,Kitakyushu,2361.0
+コーヒー,coffee,g,37,岐阜市,Gifu,2354.0
+コーヒー,coffee,g,38,高松市,Takamatsu,2339.0
+コーヒー,coffee,g,39,大分市,Oita,2331.0
+コーヒー,coffee,g,40,富山市,Toyama,2312.0
+コーヒー,coffee,g,41,那覇市,Naha,2286.0
+コーヒー,coffee,g,42,熊本市,Kumamoto,2266.0
+コーヒー,coffee,g,43,和歌山市,Wakayama,2249.0
+コーヒー,coffee,g,44,甲府市,Kofu,2219.0
+コーヒー,coffee,g,45,松山市,Matsuyama,2191.0
+コーヒー,coffee,g,46,佐賀市,Saga,2061.0
+コーヒー,coffee,g,47,鹿児島市,Kagoshima,2015.0
+コーヒー,coffee,g,48,高知市,Kochi,2005.0
+コーヒー,coffee,g,49,福井市,Fukui,1937.0
+コーヒー,coffee,g,50,宮崎市,Miyazaki,1875.0
+コーヒー,coffee,g,51,浜松市,Hamamatsu,1790.0
+コーヒー,coffee,g,52,静岡市,Shizuoka,1677.0
+コーヒー飲料,coffee beverages,JPY,0,全国,Japan (national),5704.0
+コーヒー飲料,coffee beverages,JPY,1,青森市,Aomori,7545.0
+コーヒー飲料,coffee beverages,JPY,2,富山市,Toyama,7199.0
+コーヒー飲料,coffee beverages,JPY,3,那覇市,Naha,6975.0
+コーヒー飲料,coffee beverages,JPY,4,高松市,Takamatsu,6762.0
+コーヒー飲料,coffee beverages,JPY,5,鳥取市,Tottori,6746.0
+コーヒー飲料,coffee beverages,JPY,6,福井市,Fukui,6671.0
+コーヒー飲料,coffee beverages,JPY,7,山口市,Yamaguchi,6528.0
+コーヒー飲料,coffee beverages,JPY,8,さいたま市,Saitama,6440.0
+コーヒー飲料,coffee beverages,JPY,9,高知市,Kochi,6271.0
+コーヒー飲料,coffee beverages,JPY,10,岐阜市,Gifu,6201.0
+コーヒー飲料,coffee beverages,JPY,11,福島市,Fukushima,6196.0
+コーヒー飲料,coffee beverages,JPY,12,和歌山市,Wakayama,6046.0
+コーヒー飲料,coffee beverages,JPY,13,大阪市,Osaka,6016.0
+コーヒー飲料,coffee beverages,JPY,14,堺市,Sakai,6006.0
+コーヒー飲料,coffee beverages,JPY,15,新潟市,Niigata,5997.0
+コーヒー飲料,coffee beverages,JPY,16,川崎市,Kawasaki,5979.0
+コーヒー飲料,coffee beverages,JPY,17,大津市,Otsu,5921.0
+コーヒー飲料,coffee beverages,JPY,18,東京都区部,Tokyo (23 wards),5816.0
+コーヒー飲料,coffee beverages,JPY,19,盛岡市,Morioka,5763.0
+コーヒー飲料,coffee beverages,JPY,20,岡山市,Okayama,5760.0
+コーヒー飲料,coffee beverages,JPY,21,広島市,Hiroshima,5665.0
+コーヒー飲料,coffee beverages,JPY,22,水戸市,Mito,5628.0
+コーヒー飲料,coffee beverages,JPY,23,札幌市,Sapporo,5626.0
+コーヒー飲料,coffee beverages,JPY,24,前橋市,Maebashi,5597.0
+コーヒー飲料,coffee beverages,JPY,25,松山市,Matsuyama,5548.0
+コーヒー飲料,coffee beverages,JPY,26,相模原市,Sagamihara,5544.0
+コーヒー飲料,coffee beverages,JPY,27,仙台市,Sendai,5536.0
+コーヒー飲料,coffee beverages,JPY,28,千葉市,Chiba,5501.0
+コーヒー飲料,coffee beverages,JPY,29,長野市,Nagano,5445.0
+コーヒー飲料,coffee beverages,JPY,30,京都市,Kyoto,5427.0
+コーヒー飲料,coffee beverages,JPY,31,名古屋市,Nagoya,5400.0
+コーヒー飲料,coffee beverages,JPY,32,山形市,Yamagata,5348.0
+コーヒー飲料,coffee beverages,JPY,33,津市,Tsu,5324.0
+コーヒー飲料,coffee beverages,JPY,34,徳島市,Tokushima,5282.0
+コーヒー飲料,coffee beverages,JPY,35,大分市,Oita,5193.0
+コーヒー飲料,coffee beverages,JPY,36,佐賀市,Saga,5153.0
+コーヒー飲料,coffee beverages,JPY,37,松江市,Matsue,5063.0
+コーヒー飲料,coffee beverages,JPY,38,甲府市,Kofu,5031.0
+コーヒー飲料,coffee beverages,JPY,39,浜松市,Hamamatsu,5008.0
+コーヒー飲料,coffee beverages,JPY,40,奈良市,Nara,4994.0
+コーヒー飲料,coffee beverages,JPY,41,福岡市,Fukuoka,4971.0
+コーヒー飲料,coffee beverages,JPY,42,秋田市,Akita,4961.0
+コーヒー飲料,coffee beverages,JPY,43,金沢市,Kanazawa,4945.0
+コーヒー飲料,coffee beverages,JPY,44,宇都宮市,Utsunomiya,4822.0
+コーヒー飲料,coffee beverages,JPY,45,鹿児島市,Kagoshima,4683.0
+コーヒー飲料,coffee beverages,JPY,46,静岡市,Shizuoka,4613.0
+コーヒー飲料,coffee beverages,JPY,47,熊本市,Kumamoto,4498.0
+コーヒー飲料,coffee beverages,JPY,48,北九州市,Kitakyushu,4494.0
+コーヒー飲料,coffee beverages,JPY,49,長崎市,Nagasaki,4482.0
+コーヒー飲料,coffee beverages,JPY,50,横浜市,Yokohama,4453.0
+コーヒー飲料,coffee beverages,JPY,51,宮崎市,Miyazaki,4423.0
+コーヒー飲料,coffee beverages,JPY,52,神戸市,Kobe,4272.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,0,全国,Japan (national),420.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,1,那覇市,Naha,780.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,2,相模原市,Sagamihara,570.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,3,盛岡市,Morioka,538.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,4,富山市,Toyama,530.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,5,さいたま市,Saitama,515.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,6,岐阜市,Gifu,502.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,7,松江市,Matsue,499.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,8,大津市,Otsu,488.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,9,鹿児島市,Kagoshima,486.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,10,岡山市,Okayama,478.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,11,札幌市,Sapporo,471.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,12,浜松市,Hamamatsu,470.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,13,鳥取市,Tottori,465.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,14,千葉市,Chiba,464.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,15,金沢市,Kanazawa,457.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,16,山形市,Yamagata,457.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,17,宇都宮市,Utsunomiya,456.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,18,東京都区部,Tokyo (23 wards),451.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,19,新潟市,Niigata,447.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,20,横浜市,Yokohama,446.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,21,川崎市,Kawasaki,444.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,22,甲府市,Kofu,440.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,23,津市,Tsu,439.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,24,広島市,Hiroshima,439.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,25,神戸市,Kobe,430.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,26,水戸市,Mito,428.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,27,熊本市,Kumamoto,421.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,28,堺市,Sakai,419.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,29,宮崎市,Miyazaki,416.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,30,山口市,Yamaguchi,414.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,31,大分市,Oita,412.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,32,前橋市,Maebashi,406.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,33,仙台市,Sendai,406.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,34,奈良市,Nara,402.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,35,高松市,Takamatsu,396.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,36,高知市,Kochi,395.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,37,名古屋市,Nagoya,392.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,38,秋田市,Akita,391.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,39,長野市,Nagano,390.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,40,福岡市,Fukuoka,383.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,41,大阪市,Osaka,381.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,42,徳島市,Tokushima,376.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,43,福島市,Fukushima,371.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,44,京都市,Kyoto,349.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,45,青森市,Aomori,344.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,46,松山市,Matsuyama,341.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,47,佐賀市,Saga,337.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,48,福井市,Fukui,331.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,49,北九州市,Kitakyushu,322.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,50,静岡市,Shizuoka,305.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,51,長崎市,Nagasaki,302.0
+ココア・ココア飲料,cocoa and cocoa drinks,JPY,52,和歌山市,Wakayama,283.0
+他の飲料,other beverages,JPY,0,全国,Japan (national),38605.0
+他の飲料,other beverages,JPY,1,福島市,Fukushima,45200.0
+他の飲料,other beverages,JPY,2,青森市,Aomori,44902.0
+他の飲料,other beverages,JPY,3,那覇市,Naha,43129.0
+他の飲料,other beverages,JPY,4,さいたま市,Saitama,42950.0
+他の飲料,other beverages,JPY,5,宇都宮市,Utsunomiya,42796.0
+他の飲料,other beverages,JPY,6,前橋市,Maebashi,42439.0
+他の飲料,other beverages,JPY,7,盛岡市,Morioka,41861.0
+他の飲料,other beverages,JPY,8,富山市,Toyama,41371.0
+他の飲料,other beverages,JPY,9,水戸市,Mito,41369.0
+他の飲料,other beverages,JPY,10,鹿児島市,Kagoshima,41356.0
+他の飲料,other beverages,JPY,11,東京都区部,Tokyo (23 wards),41246.0
+他の飲料,other beverages,JPY,12,千葉市,Chiba,41093.0
+他の飲料,other beverages,JPY,13,川崎市,Kawasaki,41072.0
+他の飲料,other beverages,JPY,14,高松市,Takamatsu,40714.0
+他の飲料,other beverages,JPY,15,徳島市,Tokushima,39948.0
+他の飲料,other beverages,JPY,16,大阪市,Osaka,39892.0
+他の飲料,other beverages,JPY,17,岡山市,Okayama,39734.0
+他の飲料,other beverages,JPY,18,浜松市,Hamamatsu,39180.0
+他の飲料,other beverages,JPY,19,仙台市,Sendai,39045.0
+他の飲料,other beverages,JPY,20,堺市,Sakai,38900.0
+他の飲料,other beverages,JPY,21,横浜市,Yokohama,38588.0
+他の飲料,other beverages,JPY,22,広島市,Hiroshima,38361.0
+他の飲料,other beverages,JPY,23,山口市,Yamaguchi,38178.0
+他の飲料,other beverages,JPY,24,宮崎市,Miyazaki,38133.0
+他の飲料,other beverages,JPY,25,山形市,Yamagata,38060.0
+他の飲料,other beverages,JPY,26,佐賀市,Saga,37774.0
+他の飲料,other beverages,JPY,27,和歌山市,Wakayama,37673.0
+他の飲料,other beverages,JPY,28,秋田市,Akita,37237.0
+他の飲料,other beverages,JPY,29,高知市,Kochi,37043.0
+他の飲料,other beverages,JPY,30,神戸市,Kobe,36885.0
+他の飲料,other beverages,JPY,31,松山市,Matsuyama,36664.0
+他の飲料,other beverages,JPY,32,新潟市,Niigata,36565.0
+他の飲料,other beverages,JPY,33,奈良市,Nara,36455.0
+他の飲料,other beverages,JPY,34,熊本市,Kumamoto,36354.0
+他の飲料,other beverages,JPY,35,相模原市,Sagamihara,36202.0
+他の飲料,other beverages,JPY,36,鳥取市,Tottori,35904.0
+他の飲料,other beverages,JPY,37,札幌市,Sapporo,35881.0
+他の飲料,other beverages,JPY,38,金沢市,Kanazawa,35845.0
+他の飲料,other beverages,JPY,39,大津市,Otsu,35685.0
+他の飲料,other beverages,JPY,40,長崎市,Nagasaki,35680.0
+他の飲料,other beverages,JPY,41,静岡市,Shizuoka,35662.0
+他の飲料,other beverages,JPY,42,岐阜市,Gifu,35588.0
+他の飲料,other beverages,JPY,43,甲府市,Kofu,35408.0
+他の飲料,other beverages,JPY,44,福岡市,Fukuoka,34645.0
+他の飲料,other beverages,JPY,45,北九州市,Kitakyushu,34540.0
+他の飲料,other beverages,JPY,46,名古屋市,Nagoya,34443.0
+他の飲料,other beverages,JPY,47,京都市,Kyoto,34233.0
+他の飲料,other beverages,JPY,48,松江市,Matsue,34133.0
+他の飲料,other beverages,JPY,49,長野市,Nagano,34090.0
+他の飲料,other beverages,JPY,50,津市,Tsu,33663.0
+他の飲料,other beverages,JPY,51,大分市,Oita,32153.0
+他の飲料,other beverages,JPY,52,福井市,Fukui,32126.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,0,全国,Japan (national),7467.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,1,青森市,Aomori,10508.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,2,盛岡市,Morioka,9614.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,3,宇都宮市,Utsunomiya,8694.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,4,富山市,Toyama,8358.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,5,さいたま市,Saitama,8277.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,6,秋田市,Akita,8158.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,7,横浜市,Yokohama,8148.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,8,東京都区部,Tokyo (23 wards),8017.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,9,福島市,Fukushima,8006.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,10,大津市,Otsu,7820.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,11,山形市,Yamagata,7819.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,12,川崎市,Kawasaki,7783.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,13,鹿児島市,Kagoshima,7779.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,14,堺市,Sakai,7748.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,15,前橋市,Maebashi,7744.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,16,水戸市,Mito,7725.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,17,高松市,Takamatsu,7666.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,18,福岡市,Fukuoka,7601.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,19,大阪市,Osaka,7570.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,20,岡山市,Okayama,7556.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,21,和歌山市,Wakayama,7483.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,22,奈良市,Nara,7437.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,23,熊本市,Kumamoto,7415.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,24,名古屋市,Nagoya,7393.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,25,千葉市,Chiba,7388.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,26,広島市,Hiroshima,7351.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,27,浜松市,Hamamatsu,7252.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,28,長崎市,Nagasaki,7247.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,29,神戸市,Kobe,7223.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,30,那覇市,Naha,7203.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,31,徳島市,Tokushima,7182.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,32,高知市,Kochi,7163.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,33,相模原市,Sagamihara,7123.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,34,津市,Tsu,7097.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,35,山口市,Yamaguchi,7063.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,36,仙台市,Sendai,7061.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,37,京都市,Kyoto,6937.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,38,新潟市,Niigata,6892.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,39,甲府市,Kofu,6857.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,40,宮崎市,Miyazaki,6845.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,41,岐阜市,Gifu,6825.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,42,長野市,Nagano,6724.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,43,静岡市,Shizuoka,6723.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,44,松山市,Matsuyama,6638.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,45,鳥取市,Tottori,6527.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,46,北九州市,Kitakyushu,6438.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,47,福井市,Fukui,6374.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,48,大分市,Oita,6335.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,49,金沢市,Kanazawa,6289.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,50,札幌市,Sapporo,6193.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,51,松江市,Matsue,6141.0
+果実・野菜ジュース,fruit and vegetable juice,JPY,52,佐賀市,Saga,5898.0
+炭酸飲料,carbonated drinks,JPY,0,全国,Japan (national),7771.0
+炭酸飲料,carbonated drinks,JPY,1,青森市,Aomori,11210.0
+炭酸飲料,carbonated drinks,JPY,2,盛岡市,Morioka,10281.0
+炭酸飲料,carbonated drinks,JPY,3,札幌市,Sapporo,10096.0
+炭酸飲料,carbonated drinks,JPY,4,福島市,Fukushima,9615.0
+炭酸飲料,carbonated drinks,JPY,5,仙台市,Sendai,9263.0
+炭酸飲料,carbonated drinks,JPY,6,川崎市,Kawasaki,9099.0
+炭酸飲料,carbonated drinks,JPY,7,佐賀市,Saga,8959.0
+炭酸飲料,carbonated drinks,JPY,8,山形市,Yamagata,8844.0
+炭酸飲料,carbonated drinks,JPY,9,さいたま市,Saitama,8840.0
+炭酸飲料,carbonated drinks,JPY,10,山口市,Yamaguchi,8739.0
+炭酸飲料,carbonated drinks,JPY,11,秋田市,Akita,8727.0
+炭酸飲料,carbonated drinks,JPY,12,高松市,Takamatsu,8667.0
+炭酸飲料,carbonated drinks,JPY,13,大阪市,Osaka,8648.0
+炭酸飲料,carbonated drinks,JPY,14,宇都宮市,Utsunomiya,8515.0
+炭酸飲料,carbonated drinks,JPY,15,松江市,Matsue,8465.0
+炭酸飲料,carbonated drinks,JPY,16,富山市,Toyama,8447.0
+炭酸飲料,carbonated drinks,JPY,17,徳島市,Tokushima,8208.0
+炭酸飲料,carbonated drinks,JPY,18,相模原市,Sagamihara,8062.0
+炭酸飲料,carbonated drinks,JPY,19,広島市,Hiroshima,8047.0
+炭酸飲料,carbonated drinks,JPY,20,新潟市,Niigata,8043.0
+炭酸飲料,carbonated drinks,JPY,21,高知市,Kochi,8031.0
+炭酸飲料,carbonated drinks,JPY,22,堺市,Sakai,8020.0
+炭酸飲料,carbonated drinks,JPY,23,那覇市,Naha,7999.0
+炭酸飲料,carbonated drinks,JPY,24,東京都区部,Tokyo (23 wards),7941.0
+炭酸飲料,carbonated drinks,JPY,25,鳥取市,Tottori,7820.0
+炭酸飲料,carbonated drinks,JPY,26,熊本市,Kumamoto,7818.0
+炭酸飲料,carbonated drinks,JPY,27,大津市,Otsu,7790.0
+炭酸飲料,carbonated drinks,JPY,28,北九州市,Kitakyushu,7783.0
+炭酸飲料,carbonated drinks,JPY,29,金沢市,Kanazawa,7721.0
+炭酸飲料,carbonated drinks,JPY,30,水戸市,Mito,7689.0
+炭酸飲料,carbonated drinks,JPY,31,横浜市,Yokohama,7676.0
+炭酸飲料,carbonated drinks,JPY,32,宮崎市,Miyazaki,7666.0
+炭酸飲料,carbonated drinks,JPY,33,千葉市,Chiba,7654.0
+炭酸飲料,carbonated drinks,JPY,34,岡山市,Okayama,7489.0
+炭酸飲料,carbonated drinks,JPY,35,甲府市,Kofu,7484.0
+炭酸飲料,carbonated drinks,JPY,36,大分市,Oita,7207.0
+炭酸飲料,carbonated drinks,JPY,37,浜松市,Hamamatsu,7184.0
+炭酸飲料,carbonated drinks,JPY,38,京都市,Kyoto,7166.0
+炭酸飲料,carbonated drinks,JPY,39,長崎市,Nagasaki,7148.0
+炭酸飲料,carbonated drinks,JPY,40,奈良市,Nara,7037.0
+炭酸飲料,carbonated drinks,JPY,41,前橋市,Maebashi,6989.0
+炭酸飲料,carbonated drinks,JPY,42,鹿児島市,Kagoshima,6799.0
+炭酸飲料,carbonated drinks,JPY,43,松山市,Matsuyama,6767.0
+炭酸飲料,carbonated drinks,JPY,44,神戸市,Kobe,6695.0
+炭酸飲料,carbonated drinks,JPY,45,静岡市,Shizuoka,6670.0
+炭酸飲料,carbonated drinks,JPY,46,長野市,Nagano,6638.0
+炭酸飲料,carbonated drinks,JPY,47,福井市,Fukui,6619.0
+炭酸飲料,carbonated drinks,JPY,48,福岡市,Fukuoka,6519.0
+炭酸飲料,carbonated drinks,JPY,49,名古屋市,Nagoya,6363.0
+炭酸飲料,carbonated drinks,JPY,50,岐阜市,Gifu,6335.0
+炭酸飲料,carbonated drinks,JPY,51,和歌山市,Wakayama,6087.0
+炭酸飲料,carbonated drinks,JPY,52,津市,Tsu,5507.0
+乳酸菌飲料,lactic acid drinks,JPY,0,全国,Japan (national),5757.0
+乳酸菌飲料,lactic acid drinks,JPY,1,鹿児島市,Kagoshima,9388.0
+乳酸菌飲料,lactic acid drinks,JPY,2,前橋市,Maebashi,8897.0
+乳酸菌飲料,lactic acid drinks,JPY,3,和歌山市,Wakayama,8072.0
+乳酸菌飲料,lactic acid drinks,JPY,4,福島市,Fukushima,8040.0
+乳酸菌飲料,lactic acid drinks,JPY,5,宇都宮市,Utsunomiya,7124.0
+乳酸菌飲料,lactic acid drinks,JPY,6,奈良市,Nara,6981.0
+乳酸菌飲料,lactic acid drinks,JPY,7,松山市,Matsuyama,6739.0
+乳酸菌飲料,lactic acid drinks,JPY,8,水戸市,Mito,6605.0
+乳酸菌飲料,lactic acid drinks,JPY,9,静岡市,Shizuoka,6506.0
+乳酸菌飲料,lactic acid drinks,JPY,10,青森市,Aomori,6370.0
+乳酸菌飲料,lactic acid drinks,JPY,11,新潟市,Niigata,6136.0
+乳酸菌飲料,lactic acid drinks,JPY,12,神戸市,Kobe,6121.0
+乳酸菌飲料,lactic acid drinks,JPY,13,長崎市,Nagasaki,6119.0
+乳酸菌飲料,lactic acid drinks,JPY,14,岐阜市,Gifu,6118.0
+乳酸菌飲料,lactic acid drinks,JPY,15,さいたま市,Saitama,6058.0
+乳酸菌飲料,lactic acid drinks,JPY,16,金沢市,Kanazawa,6052.0
+乳酸菌飲料,lactic acid drinks,JPY,17,東京都区部,Tokyo (23 wards),5963.0
+乳酸菌飲料,lactic acid drinks,JPY,18,宮崎市,Miyazaki,5858.0
+乳酸菌飲料,lactic acid drinks,JPY,19,大阪市,Osaka,5809.0
+乳酸菌飲料,lactic acid drinks,JPY,20,千葉市,Chiba,5802.0
+乳酸菌飲料,lactic acid drinks,JPY,21,熊本市,Kumamoto,5755.0
+乳酸菌飲料,lactic acid drinks,JPY,22,鳥取市,Tottori,5663.0
+乳酸菌飲料,lactic acid drinks,JPY,23,堺市,Sakai,5529.0
+乳酸菌飲料,lactic acid drinks,JPY,24,津市,Tsu,5505.0
+乳酸菌飲料,lactic acid drinks,JPY,25,佐賀市,Saga,5488.0
+乳酸菌飲料,lactic acid drinks,JPY,26,岡山市,Okayama,5474.0
+乳酸菌飲料,lactic acid drinks,JPY,27,横浜市,Yokohama,5466.0
+乳酸菌飲料,lactic acid drinks,JPY,28,浜松市,Hamamatsu,5446.0
+乳酸菌飲料,lactic acid drinks,JPY,29,那覇市,Naha,5377.0
+乳酸菌飲料,lactic acid drinks,JPY,30,仙台市,Sendai,5294.0
+乳酸菌飲料,lactic acid drinks,JPY,31,山形市,Yamagata,5246.0
+乳酸菌飲料,lactic acid drinks,JPY,32,富山市,Toyama,5219.0
+乳酸菌飲料,lactic acid drinks,JPY,33,名古屋市,Nagoya,5200.0
+乳酸菌飲料,lactic acid drinks,JPY,34,川崎市,Kawasaki,5094.0
+乳酸菌飲料,lactic acid drinks,JPY,35,広島市,Hiroshima,5093.0
+乳酸菌飲料,lactic acid drinks,JPY,36,山口市,Yamaguchi,5070.0
+乳酸菌飲料,lactic acid drinks,JPY,37,高松市,Takamatsu,4944.0
+乳酸菌飲料,lactic acid drinks,JPY,38,盛岡市,Morioka,4907.0
+乳酸菌飲料,lactic acid drinks,JPY,39,福井市,Fukui,4869.0
+乳酸菌飲料,lactic acid drinks,JPY,40,高知市,Kochi,4771.0
+乳酸菌飲料,lactic acid drinks,JPY,41,秋田市,Akita,4750.0
+乳酸菌飲料,lactic acid drinks,JPY,42,長野市,Nagano,4714.0
+乳酸菌飲料,lactic acid drinks,JPY,43,北九州市,Kitakyushu,4708.0
+乳酸菌飲料,lactic acid drinks,JPY,44,京都市,Kyoto,4698.0
+乳酸菌飲料,lactic acid drinks,JPY,45,松江市,Matsue,4675.0
+乳酸菌飲料,lactic acid drinks,JPY,46,甲府市,Kofu,4605.0
+乳酸菌飲料,lactic acid drinks,JPY,47,福岡市,Fukuoka,4510.0
+乳酸菌飲料,lactic acid drinks,JPY,48,徳島市,Tokushima,4452.0
+乳酸菌飲料,lactic acid drinks,JPY,49,大津市,Otsu,4002.0
+乳酸菌飲料,lactic acid drinks,JPY,50,相模原市,Sagamihara,3932.0
+乳酸菌飲料,lactic acid drinks,JPY,51,札幌市,Sapporo,3779.0
+乳酸菌飲料,lactic acid drinks,JPY,52,大分市,Oita,2776.0
+乳飲料,milk drinks,JPY,0,全国,Japan (national),2868.0
+乳飲料,milk drinks,JPY,1,福島市,Fukushima,3811.0
+乳飲料,milk drinks,JPY,2,堺市,Sakai,3801.0
+乳飲料,milk drinks,JPY,3,徳島市,Tokushima,3724.0
+乳飲料,milk drinks,JPY,4,岡山市,Okayama,3637.0
+乳飲料,milk drinks,JPY,5,鳥取市,Tottori,3582.0
+乳飲料,milk drinks,JPY,6,仙台市,Sendai,3574.0
+乳飲料,milk drinks,JPY,7,大阪市,Osaka,3540.0
+乳飲料,milk drinks,JPY,8,川崎市,Kawasaki,3509.0
+乳飲料,milk drinks,JPY,9,高知市,Kochi,3457.0
+乳飲料,milk drinks,JPY,10,広島市,Hiroshima,3322.0
+乳飲料,milk drinks,JPY,11,佐賀市,Saga,3220.0
+乳飲料,milk drinks,JPY,12,松山市,Matsuyama,3138.0
+乳飲料,milk drinks,JPY,13,浜松市,Hamamatsu,3109.0
+乳飲料,milk drinks,JPY,14,さいたま市,Saitama,3109.0
+乳飲料,milk drinks,JPY,15,山口市,Yamaguchi,3098.0
+乳飲料,milk drinks,JPY,16,松江市,Matsue,3090.0
+乳飲料,milk drinks,JPY,17,那覇市,Naha,3063.0
+乳飲料,milk drinks,JPY,18,青森市,Aomori,3002.0
+乳飲料,milk drinks,JPY,19,高松市,Takamatsu,2992.0
+乳飲料,milk drinks,JPY,20,甲府市,Kofu,2990.0
+乳飲料,milk drinks,JPY,21,東京都区部,Tokyo (23 wards),2924.0
+乳飲料,milk drinks,JPY,22,富山市,Toyama,2915.0
+乳飲料,milk drinks,JPY,23,長崎市,Nagasaki,2908.0
+乳飲料,milk drinks,JPY,24,宇都宮市,Utsunomiya,2895.0
+乳飲料,milk drinks,JPY,25,千葉市,Chiba,2859.0
+乳飲料,milk drinks,JPY,26,札幌市,Sapporo,2840.0
+乳飲料,milk drinks,JPY,27,前橋市,Maebashi,2838.0
+乳飲料,milk drinks,JPY,28,岐阜市,Gifu,2819.0
+乳飲料,milk drinks,JPY,29,相模原市,Sagamihara,2761.0
+乳飲料,milk drinks,JPY,30,神戸市,Kobe,2759.0
+乳飲料,milk drinks,JPY,31,大津市,Otsu,2751.0
+乳飲料,milk drinks,JPY,32,盛岡市,Morioka,2719.0
+乳飲料,milk drinks,JPY,33,宮崎市,Miyazaki,2665.0
+乳飲料,milk drinks,JPY,34,水戸市,Mito,2572.0
+乳飲料,milk drinks,JPY,35,京都市,Kyoto,2545.0
+乳飲料,milk drinks,JPY,36,金沢市,Kanazawa,2544.0
+乳飲料,milk drinks,JPY,37,福井市,Fukui,2483.0
+乳飲料,milk drinks,JPY,38,北九州市,Kitakyushu,2466.0
+乳飲料,milk drinks,JPY,39,熊本市,Kumamoto,2392.0
+乳飲料,milk drinks,JPY,40,奈良市,Nara,2389.0
+乳飲料,milk drinks,JPY,41,横浜市,Yokohama,2378.0
+乳飲料,milk drinks,JPY,42,大分市,Oita,2372.0
+乳飲料,milk drinks,JPY,43,長野市,Nagano,2323.0
+乳飲料,milk drinks,JPY,44,和歌山市,Wakayama,2303.0
+乳飲料,milk drinks,JPY,45,新潟市,Niigata,2297.0
+乳飲料,milk drinks,JPY,46,名古屋市,Nagoya,2278.0
+乳飲料,milk drinks,JPY,47,鹿児島市,Kagoshima,2270.0
+乳飲料,milk drinks,JPY,48,山形市,Yamagata,2242.0
+乳飲料,milk drinks,JPY,49,秋田市,Akita,2191.0
+乳飲料,milk drinks,JPY,50,福岡市,Fukuoka,2184.0
+乳飲料,milk drinks,JPY,51,静岡市,Shizuoka,2159.0
+乳飲料,milk drinks,JPY,52,津市,Tsu,2070.0
+ミネラルウォーター,mineral water,JPY,0,全国,Japan (national),4421.0
+ミネラルウォーター,mineral water,JPY,1,那覇市,Naha,7711.0
+ミネラルウォーター,mineral water,JPY,2,さいたま市,Saitama,6031.0
+ミネラルウォーター,mineral water,JPY,3,千葉市,Chiba,5949.0
+ミネラルウォーター,mineral water,JPY,4,浜松市,Hamamatsu,5855.0
+ミネラルウォーター,mineral water,JPY,5,徳島市,Tokushima,5720.0
+ミネラルウォーター,mineral water,JPY,6,高松市,Takamatsu,5673.0
+ミネラルウォーター,mineral water,JPY,7,東京都区部,Tokyo (23 wards),5555.0
+ミネラルウォーター,mineral water,JPY,8,水戸市,Mito,5397.0
+ミネラルウォーター,mineral water,JPY,9,鹿児島市,Kagoshima,5101.0
+ミネラルウォーター,mineral water,JPY,10,前橋市,Maebashi,4929.0
+ミネラルウォーター,mineral water,JPY,11,横浜市,Yokohama,4832.0
+ミネラルウォーター,mineral water,JPY,12,相模原市,Sagamihara,4705.0
+ミネラルウォーター,mineral water,JPY,13,川崎市,Kawasaki,4643.0
+ミネラルウォーター,mineral water,JPY,14,広島市,Hiroshima,4633.0
+ミネラルウォーター,mineral water,JPY,15,宮崎市,Miyazaki,4599.0
+ミネラルウォーター,mineral water,JPY,16,和歌山市,Wakayama,4517.0
+ミネラルウォーター,mineral water,JPY,17,福島市,Fukushima,4484.0
+ミネラルウォーター,mineral water,JPY,18,宇都宮市,Utsunomiya,4458.0
+ミネラルウォーター,mineral water,JPY,19,大阪市,Osaka,4442.0
+ミネラルウォーター,mineral water,JPY,20,静岡市,Shizuoka,4397.0
+ミネラルウォーター,mineral water,JPY,21,大分市,Oita,4338.0
+ミネラルウォーター,mineral water,JPY,22,岡山市,Okayama,4174.0
+ミネラルウォーター,mineral water,JPY,23,名古屋市,Nagoya,4108.0
+ミネラルウォーター,mineral water,JPY,24,福岡市,Fukuoka,4050.0
+ミネラルウォーター,mineral water,JPY,25,富山市,Toyama,3968.0
+ミネラルウォーター,mineral water,JPY,26,神戸市,Kobe,3968.0
+ミネラルウォーター,mineral water,JPY,27,堺市,Sakai,3940.0
+ミネラルウォーター,mineral water,JPY,28,長崎市,Nagasaki,3894.0
+ミネラルウォーター,mineral water,JPY,29,奈良市,Nara,3873.0
+ミネラルウォーター,mineral water,JPY,30,松山市,Matsuyama,3866.0
+ミネラルウォーター,mineral water,JPY,31,岐阜市,Gifu,3799.0
+ミネラルウォーター,mineral water,JPY,32,京都市,Kyoto,3695.0
+ミネラルウォーター,mineral water,JPY,33,佐賀市,Saga,3674.0
+ミネラルウォーター,mineral water,JPY,34,山形市,Yamagata,3668.0
+ミネラルウォーター,mineral water,JPY,35,北九州市,Kitakyushu,3655.0
+ミネラルウォーター,mineral water,JPY,36,熊本市,Kumamoto,3640.0
+ミネラルウォーター,mineral water,JPY,37,長野市,Nagano,3640.0
+ミネラルウォーター,mineral water,JPY,38,秋田市,Akita,3624.0
+ミネラルウォーター,mineral water,JPY,39,津市,Tsu,3621.0
+ミネラルウォーター,mineral water,JPY,40,山口市,Yamaguchi,3609.0
+ミネラルウォーター,mineral water,JPY,41,新潟市,Niigata,3562.0
+ミネラルウォーター,mineral water,JPY,42,仙台市,Sendai,3532.0
+ミネラルウォーター,mineral water,JPY,43,高知市,Kochi,3527.0
+ミネラルウォーター,mineral water,JPY,44,甲府市,Kofu,3525.0
+ミネラルウォーター,mineral water,JPY,45,松江市,Matsue,3481.0
+ミネラルウォーター,mineral water,JPY,46,札幌市,Sapporo,3424.0
+ミネラルウォーター,mineral water,JPY,47,福井市,Fukui,3377.0
+ミネラルウォーター,mineral water,JPY,48,大津市,Otsu,3215.0
+ミネラルウォーター,mineral water,JPY,49,金沢市,Kanazawa,3006.0
+ミネラルウォーター,mineral water,JPY,50,盛岡市,Morioka,2841.0
+ミネラルウォーター,mineral water,JPY,51,鳥取市,Tottori,2766.0
+ミネラルウォーター,mineral water,JPY,52,青森市,Aomori,2729.0
+スポーツドリンク,sports drinks,JPY,0,全国,Japan (national),1595.0
+スポーツドリンク,sports drinks,JPY,1,山口市,Yamaguchi,2554.0
+スポーツドリンク,sports drinks,JPY,2,徳島市,Tokushima,2187.0
+スポーツドリンク,sports drinks,JPY,3,青森市,Aomori,2172.0
+スポーツドリンク,sports drinks,JPY,4,山形市,Yamagata,2084.0
+スポーツドリンク,sports drinks,JPY,5,福島市,Fukushima,2019.0
+スポーツドリンク,sports drinks,JPY,6,宇都宮市,Utsunomiya,1962.0
+スポーツドリンク,sports drinks,JPY,7,大津市,Otsu,1951.0
+スポーツドリンク,sports drinks,JPY,8,前橋市,Maebashi,1949.0
+スポーツドリンク,sports drinks,JPY,9,高松市,Takamatsu,1920.0
+スポーツドリンク,sports drinks,JPY,10,富山市,Toyama,1905.0
+スポーツドリンク,sports drinks,JPY,11,鹿児島市,Kagoshima,1877.0
+スポーツドリンク,sports drinks,JPY,12,松山市,Matsuyama,1876.0
+スポーツドリンク,sports drinks,JPY,13,盛岡市,Morioka,1860.0
+スポーツドリンク,sports drinks,JPY,14,岡山市,Okayama,1855.0
+スポーツドリンク,sports drinks,JPY,15,秋田市,Akita,1843.0
+スポーツドリンク,sports drinks,JPY,16,宮崎市,Miyazaki,1813.0
+スポーツドリンク,sports drinks,JPY,17,高知市,Kochi,1787.0
+スポーツドリンク,sports drinks,JPY,18,水戸市,Mito,1758.0
+スポーツドリンク,sports drinks,JPY,19,新潟市,Niigata,1728.0
+スポーツドリンク,sports drinks,JPY,20,佐賀市,Saga,1726.0
+スポーツドリンク,sports drinks,JPY,21,千葉市,Chiba,1720.0
+スポーツドリンク,sports drinks,JPY,22,金沢市,Kanazawa,1707.0
+スポーツドリンク,sports drinks,JPY,23,鳥取市,Tottori,1674.0
+スポーツドリンク,sports drinks,JPY,24,川崎市,Kawasaki,1660.0
+スポーツドリンク,sports drinks,JPY,25,仙台市,Sendai,1619.0
+スポーツドリンク,sports drinks,JPY,26,広島市,Hiroshima,1613.0
+スポーツドリンク,sports drinks,JPY,27,甲府市,Kofu,1594.0
+スポーツドリンク,sports drinks,JPY,28,大阪市,Osaka,1575.0
+スポーツドリンク,sports drinks,JPY,29,和歌山市,Wakayama,1567.0
+スポーツドリンク,sports drinks,JPY,30,静岡市,Shizuoka,1566.0
+スポーツドリンク,sports drinks,JPY,31,堺市,Sakai,1552.0
+スポーツドリンク,sports drinks,JPY,32,岐阜市,Gifu,1514.0
+スポーツドリンク,sports drinks,JPY,33,津市,Tsu,1510.0
+スポーツドリンク,sports drinks,JPY,34,相模原市,Sagamihara,1468.0
+スポーツドリンク,sports drinks,JPY,35,奈良市,Nara,1458.0
+スポーツドリンク,sports drinks,JPY,36,熊本市,Kumamoto,1435.0
+スポーツドリンク,sports drinks,JPY,37,横浜市,Yokohama,1432.0
+スポーツドリンク,sports drinks,JPY,38,北九州市,Kitakyushu,1419.0
+スポーツドリンク,sports drinks,JPY,39,浜松市,Hamamatsu,1415.0
+スポーツドリンク,sports drinks,JPY,40,福井市,Fukui,1389.0
+スポーツドリンク,sports drinks,JPY,41,さいたま市,Saitama,1362.0
+スポーツドリンク,sports drinks,JPY,42,名古屋市,Nagoya,1353.0
+スポーツドリンク,sports drinks,JPY,43,札幌市,Sapporo,1349.0
+スポーツドリンク,sports drinks,JPY,44,東京都区部,Tokyo (23 wards),1321.0
+スポーツドリンク,sports drinks,JPY,45,松江市,Matsue,1287.0
+スポーツドリンク,sports drinks,JPY,46,大分市,Oita,1280.0
+スポーツドリンク,sports drinks,JPY,47,京都市,Kyoto,1259.0
+スポーツドリンク,sports drinks,JPY,48,那覇市,Naha,1253.0
+スポーツドリンク,sports drinks,JPY,49,長崎市,Nagasaki,1244.0
+スポーツドリンク,sports drinks,JPY,50,長野市,Nagano,1126.0
+スポーツドリンク,sports drinks,JPY,51,神戸市,Kobe,1117.0
+スポーツドリンク,sports drinks,JPY,52,福岡市,Fukuoka,1117.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,0,全国,Japan (national),8726.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,1,富山市,Toyama,10561.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,2,那覇市,Naha,10523.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,3,千葉市,Chiba,9722.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,4,盛岡市,Morioka,9640.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,5,水戸市,Mito,9623.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,6,岡山市,Okayama,9549.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,7,東京都区部,Tokyo (23 wards),9525.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,8,川崎市,Kawasaki,9285.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,9,さいたま市,Saitama,9273.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,10,福島市,Fukushima,9223.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,11,宇都宮市,Utsunomiya,9148.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,12,前橋市,Maebashi,9093.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,13,神戸市,Kobe,9002.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,14,長野市,Nagano,8925.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,15,浜松市,Hamamatsu,8918.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,16,青森市,Aomori,8912.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,17,高松市,Takamatsu,8853.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,18,佐賀市,Saga,8809.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,19,仙台市,Sendai,8702.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,20,宮崎市,Miyazaki,8686.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,21,福岡市,Fukuoka,8664.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,22,横浜市,Yokohama,8657.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,23,金沢市,Kanazawa,8526.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,24,徳島市,Tokushima,8474.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,25,甲府市,Kofu,8352.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,26,津市,Tsu,8352.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,27,堺市,Sakai,8309.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,28,高知市,Kochi,8307.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,29,大阪市,Osaka,8306.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,30,広島市,Hiroshima,8301.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,31,札幌市,Sapporo,8199.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,32,岐阜市,Gifu,8179.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,33,山形市,Yamagata,8159.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,34,大津市,Otsu,8154.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,35,相模原市,Sagamihara,8151.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,36,鹿児島市,Kagoshima,8142.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,37,北九州市,Kitakyushu,8073.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,38,山口市,Yamaguchi,8046.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,39,秋田市,Akita,7943.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,40,京都市,Kyoto,7933.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,41,新潟市,Niigata,7907.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,42,熊本市,Kumamoto,7899.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,43,鳥取市,Tottori,7871.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,44,大分市,Oita,7845.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,45,名古屋市,Nagoya,7747.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,46,和歌山市,Wakayama,7643.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,47,松山市,Matsuyama,7641.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,48,静岡市,Shizuoka,7640.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,49,奈良市,Nara,7280.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,50,長崎市,Nagasaki,7120.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,51,福井市,Fukui,7014.0
+他の飲料のその他,"other beverages, n.e.c.",JPY,52,松江市,Matsue,6995.0

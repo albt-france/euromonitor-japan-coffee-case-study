@@ -1,0 +1,339 @@
+channel,chain,city,outlets
+cafe,% Arabica,Kyoto,2
+cafe,% Arabica,Tokyo,2
+cafe,Accea,Osaka,1
+cafe,BECK'S COFFEE SHOP,Tokyo,15
+cafe,Blue Bottle Coffee,Fukuoka,2
+cafe,Blue Bottle Coffee,Kyoto,1
+cafe,Blue Bottle Coffee,Osaka,1
+cafe,Blue Bottle Coffee,Tokyo,11
+cafe,CAFFÈ VELOCE,Fukuoka,2
+cafe,CAFFÈ VELOCE,Kyoto,3
+cafe,CAFFÈ VELOCE,Osaka,6
+cafe,CAFFÈ VELOCE,Tokyo,96
+cafe,CAFÉ de CRIÉ,Fukuoka,3
+cafe,CAFÉ de CRIÉ,Kyoto,1
+cafe,CAFÉ de CRIÉ,Osaka,4
+cafe,CAFÉ de CRIÉ,Sapporo,2
+cafe,CAFÉ de CRIÉ,Tokyo,53
+cafe,Cafe de CRIE,Osaka,2
+cafe,Cafe de CRIE,Tokyo,3
+cafe,Chatime,Tokyo,1
+cafe,Chun Shui Tang,Tokyo,1
+cafe,CoCo,Fukuoka,1
+cafe,CoCo,Kyoto,1
+cafe,CoCo,Osaka,1
+cafe,CoCo,Tokyo,5
+cafe,Costa,Tokyo,1
+cafe,DOUTOR,Fukuoka,8
+cafe,DOUTOR,Kyoto,9
+cafe,DOUTOR,Osaka,46
+cafe,DOUTOR,Sapporo,7
+cafe,DOUTOR,Tokyo,357
+cafe,Délifrance,Kyoto,1
+cafe,Délifrance,Tokyo,1
+cafe,EXCELSIOR CAFFÉ,Fukuoka,1
+cafe,EXCELSIOR CAFFÉ,Kyoto,1
+cafe,EXCELSIOR CAFFÉ,Osaka,3
+cafe,EXCELSIOR CAFFÉ,Tokyo,65
+cafe,Fujiya,Tokyo,1
+cafe,Ginza Cozy Corner,Tokyo,2
+cafe,Gloria Jean's,Osaka,1
+cafe,Godiva,Osaka,1
+cafe,Godiva,Tokyo,2
+cafe,Gong Cha,Osaka,4
+cafe,Gong Cha,Tokyo,10
+cafe,Happy Lemon,Tokyo,1
+cafe,Hoshino Coffee,Fukuoka,2
+cafe,Hoshino Coffee,Kyoto,2
+cafe,Hoshino Coffee,Osaka,10
+cafe,Hoshino Coffee,Sapporo,1
+cafe,Hoshino Coffee,Tokyo,26
+cafe,KOMEDA'S Coffee,Fukuoka,9
+cafe,KOMEDA'S Coffee,Kyoto,11
+cafe,KOMEDA'S Coffee,Osaka,24
+cafe,KOMEDA'S Coffee,Sapporo,10
+cafe,KOMEDA'S Coffee,Tokyo,49
+cafe,Kohikan,Kyoto,2
+cafe,Kohikan,Osaka,17
+cafe,Kohikan,Tokyo,34
+cafe,Ladurée,Kyoto,1
+cafe,Lavazza,Tokyo,1
+cafe,Le Pain Quotidien,Tokyo,2
+cafe,MUSASHI NO MORI COFFEE,Sapporo,2
+cafe,MUSASHI NO MORI COFFEE,Tokyo,6
+cafe,McCafé,Fukuoka,1
+cafe,Mixue Ice Cream & Tea,Tokyo,2
+cafe,Mother Moon Café,Kyoto,1
+cafe,PRONTO,Fukuoka,3
+cafe,PRONTO,Kyoto,1
+cafe,PRONTO,Osaka,5
+cafe,PRONTO,Sapporo,2
+cafe,PRONTO,Tokyo,54
+cafe,Paul,Tokyo,1
+cafe,Renoir,Tokyo,60
+cafe,ST.MARC CAFÉ,Fukuoka,2
+cafe,ST.MARC CAFÉ,Kyoto,3
+cafe,ST.MARC CAFÉ,Osaka,17
+cafe,ST.MARC CAFÉ,Sapporo,1
+cafe,ST.MARC CAFÉ,Tokyo,93
+cafe,Seattle's Best Coffee,Fukuoka,2
+cafe,Seattle's Best Coffee,Osaka,2
+cafe,Segafredo,Tokyo,10
+cafe,Starbucks,Fukuoka,24
+cafe,Starbucks,Kyoto,28
+cafe,Starbucks,Osaka,73
+cafe,Starbucks,Sapporo,24
+cafe,Starbucks,Tokyo,323
+cafe,Streamer Coffee Company,Osaka,1
+cafe,Streamer Coffee Company,Tokyo,6
+cafe,Stumptown Coffee Roasters,Kyoto,1
+cafe,Truedan,Tokyo,1
+cafe,Tully's Coffee,Fukuoka,4
+cafe,Tully's Coffee,Kyoto,8
+cafe,Tully's Coffee,Osaka,35
+cafe,Tully's Coffee,Sapporo,12
+cafe,Tully's Coffee,Tokyo,190
+cafe,Ueshima Coffee House,Fukuoka,1
+cafe,Ueshima Coffee House,Kyoto,3
+cafe,Ueshima Coffee House,Osaka,8
+cafe,Ueshima Coffee House,Sapporo,1
+cafe,Ueshima Coffee House,Tokyo,32
+cafe,Vie de France,Osaka,1
+cafe,Vie de France,Tokyo,1
+cafe,Xing Fu Tang,Kyoto,1
+cafe,unnamed chain,Osaka,1
+coffee_specialist,EXCELSIOR CAFFÉ,Tokyo,1
+coffee_specialist,Kaldi Coffee Farm,Fukuoka,3
+coffee_specialist,Kaldi Coffee Farm,Kyoto,1
+coffee_specialist,Kaldi Coffee Farm,Osaka,6
+coffee_specialist,Kaldi Coffee Farm,Sapporo,1
+coffee_specialist,Kaldi Coffee Farm,Tokyo,26
+coffee_specialist,Kohikan,Tokyo,1
+coffee_specialist,Nespresso,Tokyo,1
+convenience,7 ELEVEN,Kyoto,14
+convenience,7 ELEVEN,Osaka,11
+convenience,7 ELEVEN,Tokyo,5
+convenience,7-ELEVEN,Fukuoka,235
+convenience,7-ELEVEN,Kyoto,188
+convenience,7-ELEVEN,Osaka,573
+convenience,7-ELEVEN,Sapporo,260
+convenience,7-ELEVEN,Tokyo,2364
+convenience,Circle K,Kyoto,3
+convenience,Circle K,Osaka,2
+convenience,Circle K,Tokyo,4
+convenience,Community Store,Tokyo,2
+convenience,Daily YAMAZAKI,Fukuoka,9
+convenience,Daily YAMAZAKI,Kyoto,13
+convenience,Daily YAMAZAKI,Osaka,47
+convenience,Daily YAMAZAKI,Tokyo,92
+convenience,Domino's,Osaka,1
+convenience,FamilyMart,Fukuoka,152
+convenience,FamilyMart,Kyoto,170
+convenience,FamilyMart,Osaka,637
+convenience,FamilyMart,Sapporo,129
+convenience,FamilyMart,Tokyo,1857
+convenience,Famima!!,Fukuoka,1
+convenience,Famima!!,Osaka,2
+convenience,Famima!!,Tokyo,3
+convenience,LAWSON,Fukuoka,146
+convenience,LAWSON,Kyoto,136
+convenience,LAWSON,Osaka,453
+convenience,LAWSON,Sapporo,206
+convenience,LAWSON,Tokyo,1021
+convenience,LAWSON STORE 100,Kyoto,9
+convenience,LAWSON STORE 100,Osaka,47
+convenience,LAWSON STORE 100,Tokyo,189
+convenience,LAWSON+Poplar,Fukuoka,1
+convenience,LAWSON+Three F,Tokyo,42
+convenience,LAWSON+toks,Tokyo,5
+convenience,MINISTOP,Fukuoka,21
+convenience,MINISTOP,Kyoto,8
+convenience,MINISTOP,Osaka,27
+convenience,MINISTOP,Tokyo,186
+convenience,McDonald's,Tokyo,1
+convenience,MrMax,Fukuoka,1
+convenience,NATURAL LAWSON,Tokyo,65
+convenience,NewDays,Tokyo,85
+convenience,Poplar,Fukuoka,3
+convenience,Poplar,Kyoto,1
+convenience,Poplar,Osaka,4
+convenience,Poplar,Tokyo,9
+convenience,Seicomart,Sapporo,231
+convenience,Subway,Tokyo,1
+convenience,Sunkus,Osaka,2
+convenience,Sunkus,Tokyo,10
+convenience,Three F,Tokyo,20
+convenience,ampm,Kyoto,1
+convenience,an3,Osaka,2
+convenience,mini Piago,Tokyo,15
+convenience,ヤマザキショップ,Fukuoka,1
+convenience,ヤマザキショップ,Kyoto,5
+convenience,ヤマザキショップ,Osaka,4
+convenience,ヤマザキショップ,Tokyo,27
+drugstore,Cocokara Fine,Fukuoka,2
+drugstore,Cocokara Fine,Kyoto,2
+drugstore,Cocokara Fine,Osaka,13
+drugstore,Cocokara Fine,Sapporo,1
+drugstore,Cocokara Fine,Tokyo,87
+drugstore,Create Pharmacy,Tokyo,5
+drugstore,Create SD,Tokyo,30
+drugstore,Daikoku Drug,Fukuoka,1
+drugstore,Daikoku Drug,Kyoto,2
+drugstore,Daikoku Drug,Osaka,21
+drugstore,Daikoku Drug,Sapporo,3
+drugstore,Daikoku Drug,Tokyo,7
+drugstore,Drug Eleven,Fukuoka,8
+drugstore,Drug Eleven,Osaka,1
+drugstore,Drug Yutaka,Kyoto,4
+drugstore,Fit Care DEPOT,Tokyo,9
+drugstore,Kirindo,Kyoto,4
+drugstore,Kirindo,Osaka,7
+drugstore,Kokumin,Osaka,13
+drugstore,Kokumin,Sapporo,3
+drugstore,Kokumin,Tokyo,5
+drugstore,Kusuri no Aoki,Kyoto,1
+drugstore,Kusurino FUKUTARO,Tokyo,19
+drugstore,Matsumoto Kiyoshi,Fukuoka,6
+drugstore,Matsumoto Kiyoshi,Kyoto,1
+drugstore,Matsumoto Kiyoshi,Osaka,11
+drugstore,Matsumoto Kiyoshi,Sapporo,5
+drugstore,Matsumoto Kiyoshi,Tokyo,101
+drugstore,OS Drug,Kyoto,2
+drugstore,OS Drug,Osaka,4
+drugstore,OS Drug,Tokyo,6
+drugstore,Officina profumo-farmaceutica di Santa Maria Novella,Kyoto,1
+drugstore,Papasu,Tokyo,23
+drugstore,SATSUDORA,Sapporo,51
+drugstore,SATSUDORA,Tokyo,1
+drugstore,Seijo,Tokyo,16
+drugstore,Seims,Sapporo,4
+drugstore,Seims,Tokyo,17
+drugstore,Sugi Pharmacy,Fukuoka,1
+drugstore,Sugi Pharmacy,Kyoto,14
+drugstore,Sugi Pharmacy,Osaka,31
+drugstore,Sugi Pharmacy,Tokyo,51
+drugstore,Sundrug,Osaka,3
+drugstore,Sundrug,Sapporo,13
+drugstore,Sundrug,Tokyo,51
+drugstore,Tomod's,Tokyo,67
+drugstore,Tsuruha,Fukuoka,1
+drugstore,Tsuruha,Kyoto,1
+drugstore,Tsuruha,Osaka,1
+drugstore,Tsuruha,Sapporo,80
+drugstore,Tsuruha,Tokyo,21
+drugstore,Welpark,Tokyo,14
+drugstore,welcia,Kyoto,3
+drugstore,welcia,Osaka,5
+drugstore,welcia,Tokyo,38
+drugstore,コスモス,Fukuoka,1
+drugstore,コスモス,Kyoto,1
+drugstore,コスモス,Osaka,5
+drugstore,コスモス,Tokyo,2
+supermarket,7-ELEVEN,Tokyo,1
+supermarket,AEON,Fukuoka,5
+supermarket,AEON,Kyoto,4
+supermarket,AEON,Osaka,8
+supermarket,AEON,Sapporo,19
+supermarket,AEON,Tokyo,22
+supermarket,AEON Foodstyle,Tokyo,1
+supermarket,APITA,Tokyo,1
+supermarket,A・Colle,Tokyo,37
+supermarket,Bel'x,Tokyo,14
+supermarket,Belc,Tokyo,10
+supermarket,Big-A,Tokyo,35
+supermarket,Bio C' Bon,Tokyo,8
+supermarket,COOP SAPPORO,Sapporo,20
+supermarket,CO・OP,Kyoto,3
+supermarket,CO・OP,Osaka,3
+supermarket,CO・OP,Tokyo,23
+supermarket,Comodi-iida,Tokyo,27
+supermarket,Don Quijote,Osaka,4
+supermarket,Don Quijote,Sapporo,2
+supermarket,Don Quijote,Tokyo,11
+supermarket,Eataly,Tokyo,2
+supermarket,Ecos,Tokyo,1
+supermarket,FRESCO,Kyoto,22
+supermarket,FRESCO,Osaka,2
+supermarket,Fuji,Tokyo,5
+supermarket,Gourmet City,Kyoto,3
+supermarket,Gourmet City,Osaka,5
+supermarket,Gourmet City,Tokyo,6
+supermarket,Gyomu Super,Fukuoka,5
+supermarket,Gyomu Super,Kyoto,13
+supermarket,Gyomu Super,Osaka,30
+supermarket,Gyomu Super,Sapporo,7
+supermarket,Gyomu Super,Tokyo,46
+supermarket,HEIWADO,Kyoto,3
+supermarket,Hanamasa,Tokyo,10
+supermarket,Hankyu OASIS,Kyoto,1
+supermarket,Hankyu OASIS,Osaka,3
+supermarket,Inageya,Tokyo,36
+supermarket,Ito-Yokado,Osaka,1
+supermarket,Ito-Yokado,Tokyo,26
+supermarket,Izumiya,Kyoto,6
+supermarket,Izumiya,Osaka,13
+supermarket,Kansai Super,Osaka,10
+supermarket,Kasumi,Tokyo,1
+supermarket,LUCKY,Sapporo,6
+supermarket,Life,Kyoto,10
+supermarket,Life,Osaka,60
+supermarket,Life,Tokyo,84
+supermarket,Lopia,Fukuoka,2
+supermarket,Lopia,Osaka,3
+supermarket,Lopia,Sapporo,2
+supermarket,Lopia,Tokyo,4
+supermarket,MANDAI,Kyoto,5
+supermarket,MANDAI,Osaka,22
+supermarket,Mammy Mart,Tokyo,3
+supermarket,Maruetsu,Tokyo,144
+supermarket,Matsumoto,Kyoto,1
+supermarket,MaxValu,Fukuoka,8
+supermarket,MaxValu,Osaka,4
+supermarket,MaxValu,Sapporo,22
+supermarket,MaxValu,Tokyo,4
+supermarket,MaxValu Express,Fukuoka,1
+supermarket,Maxvalu Tokai,Fukuoka,5
+supermarket,Maxvalu Tokai,Osaka,1
+supermarket,Maxvalu Tokai,Tokyo,2
+supermarket,My Basket,Sapporo,40
+supermarket,My Basket,Tokyo,525
+supermarket,OK,Osaka,1
+supermarket,OK,Tokyo,60
+supermarket,Olympic,Tokyo,28
+supermarket,PEACOCK STORE,Tokyo,19
+supermarket,PIAGO,Tokyo,8
+supermarket,RALSE MART,Sapporo,10
+supermarket,SUPER ARCS,Sapporo,11
+supermarket,SUPER Tamade,Osaka,1
+supermarket,Seijo Ishii,Kyoto,2
+supermarket,Seijo Ishii,Osaka,7
+supermarket,Seijo Ishii,Tokyo,47
+supermarket,Seiyu,Kyoto,4
+supermarket,Seiyu,Osaka,2
+supermarket,Seiyu,Tokyo,58
+supermarket,Sotetsu Rosen,Tokyo,4
+supermarket,Sugi Pharmacy,Tokyo,1
+supermarket,Summit,Tokyo,69
+supermarket,Sundi,Kyoto,9
+supermarket,Sundi,Osaka,27
+supermarket,Sundi,Tokyo,2
+supermarket,Super Value,Tokyo,5
+supermarket,THE BIG,Sapporo,9
+supermarket,TOKOU STORE,Sapporo,18
+supermarket,Tesco,Tokyo,1
+supermarket,Tobu Store,Tokyo,23
+supermarket,Tokyu Store,Tokyo,42
+supermarket,Trial,Fukuoka,5
+supermarket,Trial,Sapporo,2
+supermarket,Valor,Kyoto,1
+supermarket,Valor,Osaka,1
+supermarket,Y'smart,Tokyo,12
+supermarket,Yaoko,Tokyo,9
+supermarket,YorkMart,Tokyo,13
+supermarket,daiei,Kyoto,1
+supermarket,daiei,Osaka,9
+supermarket,daiei,Tokyo,13
+supermarket,mini Piago,Tokyo,1
+supermarket,unnamed chain,Tokyo,1
+supermarket,コノミヤ,Osaka,1

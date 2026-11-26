@@ -1,0 +1,10 @@
+city,channel,n_stores,n_lines,mean_jpy_per_g
+Kyoto,all channels,20,307,6.327
+Tokyo,all channels,40,454,4.774
+Kyoto,coffee_specialist,10,197,7.947
+Tokyo,coffee_specialist,5,99,8.729
+Kyoto,convenience,5,10,3.426
+Tokyo,convenience,13,24,4.055
+Tokyo,drugstore,9,70,3.312
+Kyoto,supermarket,5,100,3.425
+Tokyo,supermarket,13,261,3.731

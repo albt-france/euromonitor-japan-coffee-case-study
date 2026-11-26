@@ -1,0 +1,4 @@
+approach,k,value_low_bn,value_central_bn,value_high_bn,volume_low_kt,volume_central_kt,volume_high_kt,status
+top-down (FIES x households),1,358.4,387.4,417.5,108.7,117.5,126.6,use
+supply (imports -> home use),2,364.7,408.3,451.1,89.0,99.6,110.1,use
+bottom-up (audit x outlets),3,224.8,380.2,567.8,65.3,108.6,158.7,use

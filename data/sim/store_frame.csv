@@ -1,0 +1,121 @@
+store_id,point_id,city,channel,store_type,auditor
+S001,P22426,Tokyo,supermarket,independent,AU2
+S002,P05618,Tokyo,supermarket,chain outlet,AU1
+S003,P15314,Tokyo,supermarket,chain outlet,AU2
+S004,P20797,Tokyo,supermarket,chain outlet,AU1
+S005,P00086,Tokyo,supermarket,chain outlet,AU2
+S006,P00852,Tokyo,supermarket,chain outlet,AU1
+S007,P12760,Tokyo,supermarket,independent,AU2
+S008,P23763,Tokyo,supermarket,chain outlet,AU1
+S009,P13020,Tokyo,supermarket,chain outlet,AU2
+S010,P22299,Tokyo,supermarket,chain outlet,AU1
+S011,P07863,Tokyo,supermarket,independent,AU2
+S012,P22501,Tokyo,supermarket,chain outlet,AU1
+S013,P07839,Tokyo,supermarket,independent,AU2
+S014,P11427,Tokyo,convenience,chain outlet,AU1
+S015,P06506,Tokyo,convenience,chain outlet,AU2
+S016,P04502,Tokyo,convenience,chain outlet,AU1
+S017,P06247,Tokyo,convenience,chain outlet,AU2
+S018,P02763,Tokyo,convenience,chain outlet,AU1
+S019,P00186,Tokyo,convenience,independent,AU2
+S020,P06230,Tokyo,convenience,chain outlet,AU1
+S021,P07786,Tokyo,convenience,chain outlet,AU2
+S022,P14035,Tokyo,convenience,chain outlet,AU1
+S023,P17977,Tokyo,convenience,chain outlet,AU2
+S024,P00817,Tokyo,convenience,chain outlet,AU1
+S025,P01412,Tokyo,convenience,independent,AU2
+S026,P03027,Tokyo,convenience,chain outlet,AU1
+S027,P08827,Tokyo,drugstore,chain outlet,AU2
+S028,P17600,Tokyo,drugstore,chain outlet,AU1
+S029,P15491,Tokyo,drugstore,chain outlet,AU2
+S030,P21006,Tokyo,drugstore,chain outlet,AU1
+S031,P12754,Tokyo,drugstore,chain outlet,AU2
+S032,P09101,Tokyo,drugstore,chain outlet,AU1
+S033,P06962,Tokyo,drugstore,chain outlet,AU2
+S034,P10191,Tokyo,drugstore,chain outlet,AU1
+S035,P18776,Tokyo,drugstore,chain outlet,AU2
+S036,P11638,Tokyo,coffee_specialist,independent,AU1
+S037,P14198,Tokyo,coffee_specialist,independent,AU2
+S038,P21264,Tokyo,coffee_specialist,independent,AU1
+S039,P08372,Tokyo,coffee_specialist,independent,AU2
+S040,P20268,Tokyo,coffee_specialist,chain outlet,AU1
+S041,P08754,Osaka,supermarket,independent,AU3
+S042,P02279,Osaka,supermarket,chain outlet,AU3
+S043,P03059,Osaka,supermarket,chain outlet,AU3
+S044,P14570,Osaka,supermarket,independent,AU3
+S045,P11793,Osaka,supermarket,chain outlet,AU3
+S046,P14339,Osaka,supermarket,chain outlet,AU3
+S047,P09235,Osaka,supermarket,chain outlet,AU3
+S048,P16171,Osaka,supermarket,independent,AU3
+S049,P22692,Osaka,convenience,chain outlet,AU3
+S050,P12564,Osaka,convenience,chain outlet,AU3
+S051,P09949,Osaka,convenience,chain outlet,AU3
+S052,P11198,Osaka,convenience,chain outlet,AU3
+S053,P21259,Osaka,convenience,chain outlet,AU3
+S054,P06203,Osaka,convenience,chain outlet,AU3
+S055,P24064,Osaka,convenience,chain outlet,AU3
+S056,P22443,Osaka,drugstore,chain outlet,AU3
+S057,P05876,Osaka,drugstore,independent,AU3
+S058,P03480,Osaka,drugstore,independent,AU3
+S059,P22350,Osaka,drugstore,chain outlet,AU3
+S060,P08064,Osaka,drugstore,independent,AU3
+S061,P16746,Osaka,coffee_specialist,chain outlet,AU3
+S062,P04047,Osaka,coffee_specialist,independent,AU3
+S063,P24152,Osaka,coffee_specialist,chain outlet,AU3
+S064,P21870,Osaka,coffee_specialist,independent,AU3
+S065,P13585,Osaka,coffee_specialist,independent,AU3
+S066,P13328,Kyoto,supermarket,independent,AU2
+S067,P18651,Kyoto,supermarket,independent,AU2
+S068,P00673,Kyoto,supermarket,independent,AU2
+S069,P12571,Kyoto,supermarket,chain outlet,AU2
+S070,P08834,Kyoto,supermarket,chain outlet,AU2
+S071,P06800,Kyoto,convenience,chain outlet,AU2
+S072,P16701,Kyoto,convenience,chain outlet,AU2
+S073,P13991,Kyoto,convenience,chain outlet,AU2
+S074,P00572,Kyoto,convenience,chain outlet,AU2
+S075,P04456,Kyoto,convenience,chain outlet,AU2
+S076,P07328,Kyoto,coffee_specialist,independent,AU2
+S077,P11142,Kyoto,coffee_specialist,independent,AU2
+S078,P20597,Kyoto,coffee_specialist,independent,AU2
+S079,P06054,Kyoto,coffee_specialist,independent,AU2
+S080,P12089,Kyoto,coffee_specialist,independent,AU2
+S081,P17678,Kyoto,coffee_specialist,independent,AU2
+S082,P15982,Kyoto,coffee_specialist,independent,AU2
+S083,P00252,Kyoto,coffee_specialist,independent,AU2
+S084,P19191,Kyoto,coffee_specialist,independent,AU2
+S085,P00785,Kyoto,coffee_specialist,independent,AU2
+S086,P19429,Sapporo,supermarket,independent,AU4
+S087,P22060,Sapporo,supermarket,independent,AU4
+S088,P22004,Sapporo,supermarket,chain outlet,AU4
+S089,P16851,Sapporo,supermarket,chain outlet,AU4
+S090,P00731,Sapporo,supermarket,chain outlet,AU4
+S091,P05973,Sapporo,supermarket,chain outlet,AU4
+S092,P00253,Sapporo,supermarket,chain outlet,AU4
+S093,P13586,Sapporo,convenience,chain outlet,AU4
+S094,P18961,Sapporo,convenience,chain outlet,AU4
+S095,P17201,Sapporo,convenience,chain outlet,AU4
+S096,P08423,Sapporo,convenience,chain outlet,AU4
+S097,P18662,Sapporo,convenience,chain outlet,AU4
+S098,P05778,Sapporo,convenience,chain outlet,AU4
+S099,P09620,Sapporo,drugstore,chain outlet,AU4
+S100,P08959,Sapporo,drugstore,chain outlet,AU4
+S101,P18077,Sapporo,drugstore,chain outlet,AU4
+S102,P13449,Sapporo,drugstore,chain outlet,AU4
+S103,P04262,Sapporo,drugstore,chain outlet,AU4
+S104,P11914,Fukuoka,supermarket,independent,AU4
+S105,P12939,Fukuoka,supermarket,independent,AU4
+S106,P04589,Fukuoka,supermarket,independent,AU4
+S107,P00864,Fukuoka,supermarket,independent,AU4
+S108,P16345,Fukuoka,supermarket,independent,AU4
+S109,P09722,Fukuoka,supermarket,independent,AU4
+S110,P18940,Fukuoka,convenience,chain outlet,AU4
+S111,P07226,Fukuoka,convenience,chain outlet,AU4
+S112,P09181,Fukuoka,convenience,chain outlet,AU4
+S113,P09113,Fukuoka,convenience,chain outlet,AU4
+S114,P14993,Fukuoka,convenience,chain outlet,AU4
+S115,P17092,Fukuoka,convenience,chain outlet,AU4
+S116,P17611,Fukuoka,drugstore,independent,AU4
+S117,P23396,Fukuoka,drugstore,chain outlet,AU4
+S118,P15035,Fukuoka,drugstore,chain outlet,AU4
+S119,P07249,Fukuoka,drugstore,independent,AU4
+S120,P15878,Fukuoka,drugstore,independent,AU4

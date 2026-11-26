@@ -1,0 +1,9 @@
+channel,wave,n_stores,oos_rate,promo_rate
+coffee_specialist,2025-10,20,0.0568,0.0818
+coffee_specialist,2026-10,20,0.0477,0.1091
+convenience,2025-10,37,0.0782,0.1067
+convenience,2026-10,37,0.101,0.0953
+drugstore,2025-10,24,0.0444,0.0986
+drugstore,2026-10,24,0.0444,0.0764
+supermarket,2025-10,39,0.0532,0.0916
+supermarket,2026-10,39,0.0451,0.1045

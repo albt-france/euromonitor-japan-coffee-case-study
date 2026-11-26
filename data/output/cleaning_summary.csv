@@ -1,0 +1,7 @@
+rule,lines_fixed
+E2 tax-exclusive prices x1.08,787
+E3 RTD unit g -> ml,390
+E3 RTD size typed x10 -> /10,6
+lines out of stock (no price),443
+lines on promotion (regular price kept),765
+lines in total,7938

@@ -1,0 +1,14 @@
+item,sql,workbook,ok
+td_value low,358.4,358.420025,True
+td_value central,387.4,387.4249925,True
+td_value high,417.5,417.52053,True
+sp_value low,364.7,364.6604745282213,True
+sp_value central,408.3,408.2738672817965,True
+sp_value high,451.1,451.13925400414945,True
+bu_value low,224.8,224.79535254924124,True
+bu_value central,380.2,380.19891402323645,True
+bu_value high,567.8,567.7568330936977,True
+final range low,380.0,380.0,True
+final range high,410.0,410.0,True
+basket JPY/g,4.097,4.0973365,True
+Checks sheet,1.0,1.0,True

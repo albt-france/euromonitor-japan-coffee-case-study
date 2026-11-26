@@ -1,0 +1,14 @@
+org_id,interviews,org_type,value_growth_pct,volume_growth_pct,z_value,z_volume,isolated_value
+ORG01,I01,green coffee importer,12.0,-3.0,0.34,0.0,false
+ORG02,I02,national coffee roaster,10.0,-4.0,-0.34,-0.67,false
+ORG03,I03,supermarket chain,9.0,-5.0,-0.67,-1.35,false
+ORG04,I05+I09,beverage manufacturer (RTD and instant),16.0,0.5,1.69,2.36,false
+ORG05,I04,convenience-store chain,7.0,-2.0,-1.35,0.67,false
+ORG06,I06,drugstore chain,11.0,-3.0,0.0,0.0,false
+ORG07,I07,specialty roaster,14.0,-6.0,1.01,-2.02,false
+ORG08,I08,industry association,11.0,-3.0,0.0,0.0,false
+ORG09,I10,cafe chain,13.0,-4.0,0.67,-0.67,false
+ORG10,I11,food distributor (wholesaler),-30.0,-32.0,-13.83,-19.56,true
+ORG11,I12,e-commerce marketplace,14.0,-1.0,1.01,1.35,false
+ORG12,I13,office and vending coffee operator,9.0,-4.0,-0.67,-0.67,false
+ORG13,I14,instant coffee packer,12.0,-3.0,0.34,0.0,false
